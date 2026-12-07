@@ -14,6 +14,10 @@
       "en": "/14-day-forecast/"
     },
     {
+      "nl": "/10-daagse-weersverwachting/",
+      "en": "/10-day-forecast/"
+    },
+    {
       "nl": "/zonsopkomst-zonsondergang/",
       "en": "/sunrise-sunset/"
     },
@@ -311,6 +315,98 @@
     {
       "nl": "/blog/geminiden-2026-vallende-sterren/",
       "en": "/blog/geminid-meteor-shower-2026/"
+    },
+    {
+      "nl": "/weer/amsterdam/14-daagse-weersverwachting/",
+      "en": "/weather/amsterdam/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/londen/14-daagse-weersverwachting/",
+      "en": "/weather/london/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/paris/14-daagse-weersverwachting/",
+      "en": "/weather/paris/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/berlijn/14-daagse-weersverwachting/",
+      "en": "/weather/berlin/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/madrid/14-daagse-weersverwachting/",
+      "en": "/weather/madrid/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/rome/14-daagse-weersverwachting/",
+      "en": "/weather/rome/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/wenen/14-daagse-weersverwachting/",
+      "en": "/weather/vienna/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/lissabon/14-daagse-weersverwachting/",
+      "en": "/weather/lisbon/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/zurich/14-daagse-weersverwachting/",
+      "en": "/weather/zurich/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/athene/14-daagse-weersverwachting/",
+      "en": "/weather/athens/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/dubai/14-daagse-weersverwachting/",
+      "en": "/weather/dubai/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/barcelona/14-daagse-weersverwachting/",
+      "en": "/weather/barcelona/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/edinburgh/14-daagse-weersverwachting/",
+      "en": "/weather/edinburgh/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/istanbul/14-daagse-weersverwachting/",
+      "en": "/weather/istanbul/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/brussel/14-daagse-weersverwachting/",
+      "en": "/weather/brussels/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/milaan/14-daagse-weersverwachting/",
+      "en": "/weather/milan/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/munchen/14-daagse-weersverwachting/",
+      "en": "/weather/munich/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/rovaniemi/14-daagse-weersverwachting/",
+      "en": "/weather/rovaniemi/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/levi/14-daagse-weersverwachting/",
+      "en": "/weather/levi/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/saariselka/14-daagse-weersverwachting/",
+      "en": "/weather/saariselka/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/tromso/14-daagse-weersverwachting/",
+      "en": "/weather/tromso/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/abisko/14-daagse-weersverwachting/",
+      "en": "/weather/abisko/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/kiruna/14-daagse-weersverwachting/",
+      "en": "/weather/kiruna/14-day-forecast/"
     }
   ]
 }

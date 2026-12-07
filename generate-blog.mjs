@@ -1616,6 +1616,8 @@ const sitemapUrls = [
   { loc: 'https://www.weathertell.com/7-day-forecast/', lastmod: today, changefreq: 'daily', priority: '0.8' },
   { loc: 'https://www.weathertell.com/weekend-forecast/', lastmod: today, changefreq: 'daily', priority: '0.8' },
   { loc: 'https://www.weathertell.com/14-day-forecast/', lastmod: today, changefreq: 'daily', priority: '0.8' },
+  { loc: 'https://www.weathertell.com/10-day-forecast/', lastmod: today, changefreq: 'daily', priority: '0.8' },
+  ...weatherSlugs.filter(slug => fs.existsSync(path.join(root, 'weather', slug, '10-day-forecast', 'index.html'))).map(slug => ({ loc: `https://www.weathertell.com/weather/${slug}/10-day-forecast/`, lastmod: today, changefreq: 'daily', priority: '0.7' })),
   { loc: 'https://www.weathertell.com/glossary/', lastmod: today, changefreq: 'monthly', priority: '0.6' },
   ...glossarySlugs.map(slug => ({ loc: `https://www.weathertell.com/glossary/${slug}/`, lastmod: today, changefreq: 'monthly', priority: '0.5' })),
   { loc: 'https://www.weathertell.com/water-temperature/', lastmod: today, changefreq: 'daily', priority: '0.6' },

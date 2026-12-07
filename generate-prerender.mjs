@@ -81,7 +81,7 @@ const fillWeather = (html, city, d) => {
 if (!process.env.SKIP_FORECAST) {
   // 1. Forecast pages.
   try {
-    const pages = ['index.html', '7-day-forecast/index.html', '14-day-forecast/index.html', 'weekend-forecast/index.html', ...dirs('weather'), ...dirs('weather').map(r => r.replace('/index.html', '/14-day-forecast/index.html'))].filter(r => fs.existsSync(path.join(root, r)));
+    const pages = ['index.html', '7-day-forecast/index.html', '14-day-forecast/index.html', 'weekend-forecast/index.html', ...dirs('weather'), ...dirs('weather').map(r => r.replace('/index.html', '/14-day-forecast/index.html')), '10-day-forecast/index.html', ...dirs('weather').map(r => r.replace('/index.html', '/10-day-forecast/index.html'))].filter(r => fs.existsSync(path.join(root, r)));
     const items = pages.map(rel => {
       const html = read(rel), body = (html.match(/<body[^>]*>/) || [''])[0];
       const a = k => (body.match(new RegExp(`data-${k}="([^"]*)"`)) || [])[1];
