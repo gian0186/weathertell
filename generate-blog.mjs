@@ -1456,6 +1456,40 @@ const posts = [
       ['Will the UK get snow in December 2026?', 'Some is possible: about 1 in 8 runs bring snow to London and Manchester in the first two weeks. Nothing points to a major snowfall yet.']
     ],
     related: [['../white-christmas-2026-odds/', 'White Christmas 2026 odds'], ['../polar-vortex-explained-winter-2026-27/', 'Polar vortex split 2026'], ['../where-is-it-warm-in-december/', 'Where is it warm in December?']]
+  },
+  {
+    slug: 'geminid-meteor-shower-2026',
+    featuredCitySlug: 'los-angeles',
+    featuredCityName: 'Los Angeles',
+    category: 'Seasons',
+    time: '5 min read',
+    datePublished: '2026-12-07',
+    photoCredit: 'Photo: Geminids over Kitt Peak National Observatory, KPNO/NOIRLab/NSF/AURA/R. Sparks, <a href="https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY 4.0)',
+    title: 'Geminid Meteor Shower 2026: Best Time to Watch and Cloud Forecast',
+    description: 'The Geminids peak on the night of December 13 to 14, 2026, with almost no moonlight. When to watch, how many to expect, and where the sky looks clear.',
+    keyFacts: [
+      '<strong>Peak:</strong> the night of Sunday, December 13, into Monday, December 14, 2026; meteors are visible from mid-evening, with the most around 2am.',
+      '<strong>Moon:</strong> no problem this year: new moon is on December 9, and on the peak night the thin crescent sets by mid-evening.',
+      '<strong>Rate:</strong> the richest shower of the year, up to 120 to 150 an hour in ideal conditions; dozens an hour from a dark rural site.',
+      '<strong>Cloud forecast:</strong> the first outlook (Dec 7) favors the Southwest, with clear skies likely in Los Angeles and Phoenix; the Northeast and the UK look cloudy.',
+      '<strong>Source:</strong> dust from the asteroid 3200 Phaethon, entering the atmosphere at about 35 km/s (22 miles per second).'
+    ],
+    lead: 'The Geminids are the best meteor shower of the year, and in 2026 the Moon stays out of the way. Unlike most showers, they are worth watching from mid-evening, not just before dawn. Here is when to look, what to expect, and where the first cloud forecast looks most promising.',
+    sections: [
+      ['when', 'When to watch the Geminids in 2026', 'The Geminids are active through the first half of December and peak on the night of Sunday, December 13, into Monday, December 14, 2026. Sources differ on the exact moment of the maximum, but all place it on December 14, so the night of the 13th is the best one, with the following night a good second choice. The radiant, the point in Gemini where the meteors seem to come from, rises in the early evening and is high in the sky by midnight, so you can start watching around 9 or 10pm local time. The best hours are around 2am, when the radiant is highest.'],
+      ['moon', 'Will the Moon get in the way?', 'No, which makes 2026 a good Geminid year. New moon falls on December 9. On the peak night the Moon is a thin crescent, about 20% lit, and it sets in the early evening, leaving the rest of the night dark.'],
+      ['how-many', 'How many meteors will you see?', 'The Geminids are the richest shower of the year. Under perfect conditions, with a completely dark sky and the radiant overhead, the rate would be about 120 to 150 meteors an hour. From a dark rural site you can realistically expect several dozen an hour; from a city, far fewer. Geminids are relatively slow, at about 35 km/s, and often bright, sometimes with a yellowish or greenish tint. Unlike most showers, they come from an asteroid, 3200 Phaethon, rather than a comet.'],
+      ['cloud-forecast', 'Cloud forecast for the peak night', 'Updated December 7. The first outlook from the European ECMWF ensemble, for 10pm to 4am local time on the night of December 13 to 14, favors the Southwest: Los Angeles and Phoenix are clear in almost all runs. Chicago and Dallas have a fair chance. The Northeast, Seattle, Miami and the UK and Ireland look mostly cloudy.</p><div class="sun-table-wrap"><table class="sun-table"><thead><tr><th>City</th><th>Cloud cover</th><th>Runs with a clear sky</th></tr></thead><tbody><tr><td><a href="../../weather/los-angeles/">Los Angeles</a></td><td>3%</td><td>44 of 51</td></tr><tr><td>Phoenix</td><td>4%</td><td>44 of 51</td></tr><tr><td><a href="../../weather/chicago/">Chicago</a></td><td>30%</td><td>25 of 51</td></tr><tr><td>Dallas</td><td>57%</td><td>18 of 51</td></tr><tr><td>Toronto</td><td>86%</td><td>14 of 51</td></tr><tr><td><a href="../../weather/denver/">Denver</a></td><td>59%</td><td>12 of 51</td></tr><tr><td><a href="../../weather/new-york/">New York</a></td><td>86%</td><td>3 of 51</td></tr><tr><td><a href="../../weather/boston/">Boston</a></td><td>85%</td><td>5 of 51</td></tr><tr><td><a href="../../weather/washington-dc/">Washington, D.C.</a></td><td>89%</td><td>4 of 51</td></tr><tr><td><a href="../../weather/seattle/">Seattle</a></td><td>97%</td><td>3 of 51</td></tr><tr><td><a href="../../weather/miami/">Miami</a></td><td>97%</td><td>4 of 51</td></tr><tr><td><a href="../../weather/london/">London</a></td><td>95%</td><td>6 of 51</td></tr><tr><td>Manchester</td><td>95%</td><td>4 of 51</td></tr><tr><td><a href="../../weather/edinburgh/">Edinburgh</a></td><td>97%</td><td>5 of 51</td></tr><tr><td><a href="../../weather/dublin/">Dublin</a></td><td>97%</td><td>6 of 51</td></tr></tbody></table></div><p class="rain-hint" style="margin-top:10px">Forecast of December 7 for 10pm to 4am local time, night of December 13 to 14: cloud cover in the middle of the 51 runs of the ECMWF ensemble (via Open-Meteo), and the number of runs with no more than 30% cloud.</p><p>The peak is still almost a week away, so this will change. On the following night, December 14 to 15, the odds improve a little in New York, Washington and Atlanta. Check your own city the evening before in the <a href="../../14-day-forecast/">14-day forecast</a>; we will update this article too.'],
+      ['tips', 'How to see the most Geminids', 'Find a dark spot away from city lights with a wide view of the sky, give your eyes at least 20 minutes to adapt and keep your phone away. You do not need to look at Gemini itself: meteors appear all over the sky. Dress warmly, because a clear December night is often below freezing, and bring a reclining chair or blanket. Missed the Leonids in November? This is a better chance; see <a href="../leonid-meteor-shower-2026/">Leonid meteor shower 2026</a>.']
+    ],
+    summary: 'The Geminids peak on the night of December 13 to 14, 2026, with the most meteors around 2am and almost no moonlight. The first cloud forecast favors the Southwest US; the Northeast and the UK look cloudy, but the forecast can still change.',
+    faq: [
+      ['When is the Geminid meteor shower in 2026?', 'The peak is on the night of Sunday, December 13, into Monday, December 14, 2026. Meteors are visible from mid-evening, with the most around 2am.'],
+      ['How many Geminids will I see?', 'Up to 120 to 150 an hour in ideal conditions, several dozen an hour from a dark rural site, and far fewer from a city.'],
+      ['Will the Moon affect the 2026 Geminids?', 'No. New moon is on December 9, and on the peak night the thin crescent sets in the early evening.'],
+      ['Where will the sky be clear for the Geminids?', 'The first forecast of December 7 favors the Southwest, with clear skies likely in Los Angeles and Phoenix. The Northeast, Seattle and the UK look mostly cloudy, but the forecast can still change.']
+    ],
+    related: [['../leonid-meteor-shower-2026/', 'Leonid meteor shower 2026'], ['../december-2026-weather-forecast/', 'December 2026 weather forecast'], ['../northern-lights-kp-index/', 'Northern lights and the Kp index']]
   }
 ];
 
