@@ -6304,6 +6304,2223 @@
     }
    ],
    "zee": null
+  },
+  "atlanta": {
+   "name": "Atlanta",
+   "maanden": [
+    {
+     "max": 11.2,
+     "min": 1.7,
+     "neerslag": 134
+    },
+    {
+     "max": 14.6,
+     "min": 4.3,
+     "neerslag": 147
+    },
+    {
+     "max": 18.1,
+     "min": 7.3,
+     "neerslag": 125
+    },
+    {
+     "max": 21.8,
+     "min": 10.3,
+     "neerslag": 119
+    },
+    {
+     "max": 26.5,
+     "min": 15.6,
+     "neerslag": 123
+    },
+    {
+     "max": 29.7,
+     "min": 19.8,
+     "neerslag": 117
+    },
+    {
+     "max": 30.9,
+     "min": 21.7,
+     "neerslag": 179
+    },
+    {
+     "max": 30.3,
+     "min": 21.2,
+     "neerslag": 150
+    },
+    {
+     "max": 28,
+     "min": 18.5,
+     "neerslag": 128
+    },
+    {
+     "max": 22.9,
+     "min": 12.7,
+     "neerslag": 93
+    },
+    {
+     "max": 17.1,
+     "min": 7,
+     "neerslag": 96
+    },
+    {
+     "max": 13.3,
+     "min": 4.4,
+     "neerslag": 136
+    }
+   ],
+   "zee": null
+  },
+  "las-vegas": {
+   "name": "Las Vegas",
+   "maanden": [
+    {
+     "max": 14.3,
+     "min": 4,
+     "neerslag": 23
+    },
+    {
+     "max": 17.3,
+     "min": 5.4,
+     "neerslag": 16
+    },
+    {
+     "max": 21.3,
+     "min": 9.2,
+     "neerslag": 15
+    },
+    {
+     "max": 27,
+     "min": 13.7,
+     "neerslag": 5
+    },
+    {
+     "max": 30.9,
+     "min": 17.7,
+     "neerslag": 5
+    },
+    {
+     "max": 38.4,
+     "min": 24.2,
+     "neerslag": 2
+    },
+    {
+     "max": 40.8,
+     "min": 27.5,
+     "neerslag": 8
+    },
+    {
+     "max": 39.4,
+     "min": 26.3,
+     "neerslag": 13
+    },
+    {
+     "max": 35.3,
+     "min": 21.9,
+     "neerslag": 9
+    },
+    {
+     "max": 27.8,
+     "min": 15.1,
+     "neerslag": 6
+    },
+    {
+     "max": 19.5,
+     "min": 8,
+     "neerslag": 9
+    },
+    {
+     "max": 14.1,
+     "min": 3.7,
+     "neerslag": 13
+    }
+   ],
+   "zee": null
+  },
+  "orlando": {
+   "name": "Orlando",
+   "maanden": [
+    {
+     "max": 20.9,
+     "min": 10.9,
+     "neerslag": 68
+    },
+    {
+     "max": 23.7,
+     "min": 13,
+     "neerslag": 59
+    },
+    {
+     "max": 26.6,
+     "min": 15.2,
+     "neerslag": 60
+    },
+    {
+     "max": 28.5,
+     "min": 17.4,
+     "neerslag": 81
+    },
+    {
+     "max": 30.7,
+     "min": 20.1,
+     "neerslag": 119
+    },
+    {
+     "max": 31.2,
+     "min": 22.9,
+     "neerslag": 236
+    },
+    {
+     "max": 31.5,
+     "min": 23.9,
+     "neerslag": 236
+    },
+    {
+     "max": 31.2,
+     "min": 24,
+     "neerslag": 269
+    },
+    {
+     "max": 30,
+     "min": 23,
+     "neerslag": 268
+    },
+    {
+     "max": 27.7,
+     "min": 20.1,
+     "neerslag": 116
+    },
+    {
+     "max": 24.9,
+     "min": 16.3,
+     "neerslag": 75
+    },
+    {
+     "max": 22.7,
+     "min": 13.6,
+     "neerslag": 67
+    }
+   ],
+   "zee": null
+  },
+  "new-orleans": {
+   "name": "New Orleans",
+   "maanden": [
+    {
+     "max": 16.2,
+     "min": 8.6,
+     "neerslag": 113
+    },
+    {
+     "max": 19.1,
+     "min": 11.2,
+     "neerslag": 107
+    },
+    {
+     "max": 22.1,
+     "min": 14.6,
+     "neerslag": 130
+    },
+    {
+     "max": 24.7,
+     "min": 17.1,
+     "neerslag": 121
+    },
+    {
+     "max": 28.4,
+     "min": 21.2,
+     "neerslag": 137
+    },
+    {
+     "max": 30.5,
+     "min": 24.3,
+     "neerslag": 199
+    },
+    {
+     "max": 31,
+     "min": 25.3,
+     "neerslag": 204
+    },
+    {
+     "max": 31.2,
+     "min": 25.5,
+     "neerslag": 225
+    },
+    {
+     "max": 29.4,
+     "min": 23.7,
+     "neerslag": 167
+    },
+    {
+     "max": 26.1,
+     "min": 19.2,
+     "neerslag": 105
+    },
+    {
+     "max": 21,
+     "min": 14.1,
+     "neerslag": 95
+    },
+    {
+     "max": 18.2,
+     "min": 11.5,
+     "neerslag": 141
+    }
+   ],
+   "zee": null
+  },
+  "minneapolis": {
+   "name": "Minneapolis",
+   "maanden": [
+    {
+     "max": -4.2,
+     "min": -13.5,
+     "neerslag": 25
+    },
+    {
+     "max": -2.3,
+     "min": -13.7,
+     "neerslag": 30
+    },
+    {
+     "max": 6,
+     "min": -4.9,
+     "neerslag": 54
+    },
+    {
+     "max": 12.1,
+     "min": 1,
+     "neerslag": 84
+    },
+    {
+     "max": 20.5,
+     "min": 8.9,
+     "neerslag": 129
+    },
+    {
+     "max": 26.9,
+     "min": 15.6,
+     "neerslag": 113
+    },
+    {
+     "max": 28.4,
+     "min": 17.5,
+     "neerslag": 104
+    },
+    {
+     "max": 26.8,
+     "min": 16.5,
+     "neerslag": 120
+    },
+    {
+     "max": 23.5,
+     "min": 13.6,
+     "neerslag": 89
+    },
+    {
+     "max": 14.4,
+     "min": 5.4,
+     "neerslag": 92
+    },
+    {
+     "max": 6,
+     "min": -2.2,
+     "neerslag": 52
+    },
+    {
+     "max": -1.1,
+     "min": -9.6,
+     "neerslag": 47
+    }
+   ],
+   "zee": null
+  },
+  "detroit": {
+   "name": "Detroit",
+   "maanden": [
+    {
+     "max": 0.5,
+     "min": -6.5,
+     "neerslag": 66
+    },
+    {
+     "max": 2.1,
+     "min": -7,
+     "neerslag": 60
+    },
+    {
+     "max": 7.4,
+     "min": -1.9,
+     "neerslag": 73
+    },
+    {
+     "max": 13.2,
+     "min": 3.2,
+     "neerslag": 90
+    },
+    {
+     "max": 20.3,
+     "min": 10.2,
+     "neerslag": 89
+    },
+    {
+     "max": 25.7,
+     "min": 15.7,
+     "neerslag": 94
+    },
+    {
+     "max": 27.9,
+     "min": 18.5,
+     "neerslag": 91
+    },
+    {
+     "max": 26.9,
+     "min": 18,
+     "neerslag": 93
+    },
+    {
+     "max": 23.7,
+     "min": 15.2,
+     "neerslag": 75
+    },
+    {
+     "max": 16.6,
+     "min": 8.5,
+     "neerslag": 88
+    },
+    {
+     "max": 8.9,
+     "min": 1.7,
+     "neerslag": 60
+    },
+    {
+     "max": 4.1,
+     "min": -2.4,
+     "neerslag": 64
+    }
+   ],
+   "zee": null
+  },
+  "charlotte": {
+   "name": "Charlotte",
+   "maanden": [
+    {
+     "max": 10.3,
+     "min": 0.7,
+     "neerslag": 109
+    },
+    {
+     "max": 13.6,
+     "min": 3,
+     "neerslag": 94
+    },
+    {
+     "max": 17.4,
+     "min": 6,
+     "neerslag": 94
+    },
+    {
+     "max": 22.2,
+     "min": 10,
+     "neerslag": 96
+    },
+    {
+     "max": 26.7,
+     "min": 15.3,
+     "neerslag": 90
+    },
+    {
+     "max": 30.7,
+     "min": 19.5,
+     "neerslag": 76
+    },
+    {
+     "max": 32.6,
+     "min": 22,
+     "neerslag": 85
+    },
+    {
+     "max": 30.9,
+     "min": 20.9,
+     "neerslag": 111
+    },
+    {
+     "max": 28,
+     "min": 18,
+     "neerslag": 124
+    },
+    {
+     "max": 22.4,
+     "min": 11.9,
+     "neerslag": 86
+    },
+    {
+     "max": 16.4,
+     "min": 6,
+     "neerslag": 88
+    },
+    {
+     "max": 12.5,
+     "min": 3.2,
+     "neerslag": 121
+    }
+   ],
+   "zee": null
+  },
+  "san-antonio": {
+   "name": "San Antonio",
+   "maanden": [
+    {
+     "max": 17.3,
+     "min": 6.3,
+     "neerslag": 55
+    },
+    {
+     "max": 19.7,
+     "min": 8.2,
+     "neerslag": 54
+    },
+    {
+     "max": 24.2,
+     "min": 12.9,
+     "neerslag": 64
+    },
+    {
+     "max": 27.2,
+     "min": 16.1,
+     "neerslag": 103
+    },
+    {
+     "max": 30.3,
+     "min": 20.2,
+     "neerslag": 172
+    },
+    {
+     "max": 33.7,
+     "min": 23.3,
+     "neerslag": 73
+    },
+    {
+     "max": 35.4,
+     "min": 24.5,
+     "neerslag": 65
+    },
+    {
+     "max": 35.5,
+     "min": 25,
+     "neerslag": 80
+    },
+    {
+     "max": 32.6,
+     "min": 22.7,
+     "neerslag": 101
+    },
+    {
+     "max": 28.3,
+     "min": 17.6,
+     "neerslag": 97
+    },
+    {
+     "max": 21.9,
+     "min": 12,
+     "neerslag": 70
+    },
+    {
+     "max": 19.1,
+     "min": 8.7,
+     "neerslag": 59
+    }
+   ],
+   "zee": null
+  },
+  "tampa": {
+   "name": "Tampa",
+   "maanden": [
+    {
+     "max": 20.6,
+     "min": 11.6,
+     "neerslag": 76
+    },
+    {
+     "max": 23.2,
+     "min": 13.8,
+     "neerslag": 59
+    },
+    {
+     "max": 25.6,
+     "min": 15.9,
+     "neerslag": 51
+    },
+    {
+     "max": 28.1,
+     "min": 18.5,
+     "neerslag": 72
+    },
+    {
+     "max": 30.5,
+     "min": 21.2,
+     "neerslag": 94
+    },
+    {
+     "max": 30.8,
+     "min": 24,
+     "neerslag": 193
+    },
+    {
+     "max": 31.2,
+     "min": 24.8,
+     "neerslag": 225
+    },
+    {
+     "max": 31.1,
+     "min": 24.9,
+     "neerslag": 254
+    },
+    {
+     "max": 30.2,
+     "min": 23.7,
+     "neerslag": 183
+    },
+    {
+     "max": 28.4,
+     "min": 20.7,
+     "neerslag": 88
+    },
+    {
+     "max": 25.3,
+     "min": 16.8,
+     "neerslag": 52
+    },
+    {
+     "max": 23,
+     "min": 14.3,
+     "neerslag": 72
+    }
+   ],
+   "zee": [
+    16.5,
+    19.4,
+    22.3,
+    24.9,
+    28.3,
+    30.2,
+    31.7,
+    31.6,
+    30.2,
+    26.5,
+    22.9,
+    19.1
+   ]
+  },
+  "kansas-city": {
+   "name": "Kansas City",
+   "maanden": [
+    {
+     "max": 4.1,
+     "min": -5.2,
+     "neerslag": 48
+    },
+    {
+     "max": 6.9,
+     "min": -4.4,
+     "neerslag": 38
+    },
+    {
+     "max": 13.4,
+     "min": 2.4,
+     "neerslag": 86
+    },
+    {
+     "max": 18.5,
+     "min": 7.1,
+     "neerslag": 110
+    },
+    {
+     "max": 23.9,
+     "min": 13.6,
+     "neerslag": 162
+    },
+    {
+     "max": 30.3,
+     "min": 19.5,
+     "neerslag": 134
+    },
+    {
+     "max": 31.2,
+     "min": 21.5,
+     "neerslag": 135
+    },
+    {
+     "max": 30.2,
+     "min": 20.3,
+     "neerslag": 134
+    },
+    {
+     "max": 27.6,
+     "min": 17.5,
+     "neerslag": 76
+    },
+    {
+     "max": 19.8,
+     "min": 9.9,
+     "neerslag": 99
+    },
+    {
+     "max": 12.3,
+     "min": 2.9,
+     "neerslag": 68
+    },
+    {
+     "max": 7.3,
+     "min": -1.8,
+     "neerslag": 49
+    }
+   ],
+   "zee": null
+  },
+  "st-louis": {
+   "name": "St. Louis",
+   "maanden": [
+    {
+     "max": 4.9,
+     "min": -4.1,
+     "neerslag": 81
+    },
+    {
+     "max": 8,
+     "min": -3.2,
+     "neerslag": 69
+    },
+    {
+     "max": 13.8,
+     "min": 2.8,
+     "neerslag": 140
+    },
+    {
+     "max": 19,
+     "min": 7.4,
+     "neerslag": 128
+    },
+    {
+     "max": 24.5,
+     "min": 14,
+     "neerslag": 138
+    },
+    {
+     "max": 30.1,
+     "min": 19.2,
+     "neerslag": 115
+    },
+    {
+     "max": 31.1,
+     "min": 21.3,
+     "neerslag": 174
+    },
+    {
+     "max": 29.6,
+     "min": 20.2,
+     "neerslag": 138
+    },
+    {
+     "max": 27.6,
+     "min": 17.2,
+     "neerslag": 119
+    },
+    {
+     "max": 20.5,
+     "min": 10.3,
+     "neerslag": 91
+    },
+    {
+     "max": 12.9,
+     "min": 3.2,
+     "neerslag": 84
+    },
+    {
+     "max": 8.3,
+     "min": -0.7,
+     "neerslag": 80
+    }
+   ],
+   "zee": null
+  },
+  "cleveland": {
+   "name": "Cleveland",
+   "maanden": [
+    {
+     "max": 1.7,
+     "min": -4.5,
+     "neerslag": 92
+    },
+    {
+     "max": 3.3,
+     "min": -4.3,
+     "neerslag": 77
+    },
+    {
+     "max": 7.1,
+     "min": -0.6,
+     "neerslag": 92
+    },
+    {
+     "max": 12.6,
+     "min": 4.4,
+     "neerslag": 101
+    },
+    {
+     "max": 19,
+     "min": 11.2,
+     "neerslag": 99
+    },
+    {
+     "max": 23.9,
+     "min": 16.7,
+     "neerslag": 116
+    },
+    {
+     "max": 26.1,
+     "min": 19.5,
+     "neerslag": 120
+    },
+    {
+     "max": 25.5,
+     "min": 19.1,
+     "neerslag": 96
+    },
+    {
+     "max": 23.1,
+     "min": 16.2,
+     "neerslag": 80
+    },
+    {
+     "max": 17.1,
+     "min": 10.4,
+     "neerslag": 100
+    },
+    {
+     "max": 10,
+     "min": 3.9,
+     "neerslag": 84
+    },
+    {
+     "max": 5.2,
+     "min": -0.4,
+     "neerslag": 89
+    }
+   ],
+   "zee": null
+  },
+  "columbus": {
+   "name": "Columbus",
+   "maanden": [
+    {
+     "max": 3.3,
+     "min": -5.2,
+     "neerslag": 90
+    },
+    {
+     "max": 6.3,
+     "min": -4.3,
+     "neerslag": 94
+    },
+    {
+     "max": 11.2,
+     "min": 0,
+     "neerslag": 115
+    },
+    {
+     "max": 16.7,
+     "min": 5,
+     "neerslag": 114
+    },
+    {
+     "max": 22.8,
+     "min": 11.7,
+     "neerslag": 115
+    },
+    {
+     "max": 27,
+     "min": 16.4,
+     "neerslag": 124
+    },
+    {
+     "max": 29,
+     "min": 19,
+     "neerslag": 118
+    },
+    {
+     "max": 28.2,
+     "min": 18.1,
+     "neerslag": 100
+    },
+    {
+     "max": 25.9,
+     "min": 15.2,
+     "neerslag": 80
+    },
+    {
+     "max": 18.9,
+     "min": 8.8,
+     "neerslag": 82
+    },
+    {
+     "max": 11.2,
+     "min": 1.9,
+     "neerslag": 79
+    },
+    {
+     "max": 6.6,
+     "min": -1.7,
+     "neerslag": 86
+    }
+   ],
+   "zee": null
+  },
+  "indianapolis": {
+   "name": "Indianapolis",
+   "maanden": [
+    {
+     "max": 3,
+     "min": -5.4,
+     "neerslag": 88
+    },
+    {
+     "max": 6.1,
+     "min": -4.2,
+     "neerslag": 83
+    },
+    {
+     "max": 11.3,
+     "min": 0.6,
+     "neerslag": 135
+    },
+    {
+     "max": 16.9,
+     "min": 5.6,
+     "neerslag": 106
+    },
+    {
+     "max": 23,
+     "min": 12.2,
+     "neerslag": 123
+    },
+    {
+     "max": 28,
+     "min": 17.3,
+     "neerslag": 102
+    },
+    {
+     "max": 29.2,
+     "min": 19.4,
+     "neerslag": 117
+    },
+    {
+     "max": 28.4,
+     "min": 18.5,
+     "neerslag": 90
+    },
+    {
+     "max": 26.1,
+     "min": 15.8,
+     "neerslag": 74
+    },
+    {
+     "max": 19.1,
+     "min": 9.3,
+     "neerslag": 80
+    },
+    {
+     "max": 11.1,
+     "min": 2.1,
+     "neerslag": 81
+    },
+    {
+     "max": 6.4,
+     "min": -1.9,
+     "neerslag": 89
+    }
+   ],
+   "zee": null
+  },
+  "raleigh": {
+   "name": "Raleigh",
+   "maanden": [
+    {
+     "max": 10.4,
+     "min": 1,
+     "neerslag": 108
+    },
+    {
+     "max": 13.3,
+     "min": 3,
+     "neerslag": 90
+    },
+    {
+     "max": 17.2,
+     "min": 6,
+     "neerslag": 93
+    },
+    {
+     "max": 22.1,
+     "min": 10.4,
+     "neerslag": 99
+    },
+    {
+     "max": 26.4,
+     "min": 15.5,
+     "neerslag": 105
+    },
+    {
+     "max": 30.2,
+     "min": 19.7,
+     "neerslag": 110
+    },
+    {
+     "max": 32.1,
+     "min": 22.2,
+     "neerslag": 123
+    },
+    {
+     "max": 30.6,
+     "min": 21.2,
+     "neerslag": 129
+    },
+    {
+     "max": 27.8,
+     "min": 18.4,
+     "neerslag": 158
+    },
+    {
+     "max": 22.4,
+     "min": 12.4,
+     "neerslag": 85
+    },
+    {
+     "max": 16.5,
+     "min": 6.4,
+     "neerslag": 90
+    },
+    {
+     "max": 12.9,
+     "min": 3.6,
+     "neerslag": 100
+    }
+   ],
+   "zee": null
+  },
+  "albuquerque": {
+   "name": "Albuquerque",
+   "maanden": [
+    {
+     "max": 7.6,
+     "min": -3.2,
+     "neerslag": 22
+    },
+    {
+     "max": 11.6,
+     "min": -1.6,
+     "neerslag": 20
+    },
+    {
+     "max": 17,
+     "min": 2.6,
+     "neerslag": 21
+    },
+    {
+     "max": 22,
+     "min": 6.8,
+     "neerslag": 14
+    },
+    {
+     "max": 26.7,
+     "min": 11.7,
+     "neerslag": 17
+    },
+    {
+     "max": 32.8,
+     "min": 17.9,
+     "neerslag": 15
+    },
+    {
+     "max": 33.8,
+     "min": 20.6,
+     "neerslag": 17
+    },
+    {
+     "max": 32.3,
+     "min": 19.2,
+     "neerslag": 18
+    },
+    {
+     "max": 29.2,
+     "min": 15.6,
+     "neerslag": 21
+    },
+    {
+     "max": 21.8,
+     "min": 8.8,
+     "neerslag": 28
+    },
+    {
+     "max": 14.3,
+     "min": 2,
+     "neerslag": 23
+    },
+    {
+     "max": 9.2,
+     "min": -1.9,
+     "neerslag": 20
+    }
+   ],
+   "zee": null
+  },
+  "buffalo": {
+   "name": "Buffalo",
+   "maanden": [
+    {
+     "max": 0.7,
+     "min": -5.9,
+     "neerslag": 82
+    },
+    {
+     "max": 1.6,
+     "min": -6,
+     "neerslag": 82
+    },
+    {
+     "max": 5.9,
+     "min": -2.4,
+     "neerslag": 82
+    },
+    {
+     "max": 11.6,
+     "min": 2.5,
+     "neerslag": 109
+    },
+    {
+     "max": 18.5,
+     "min": 9.2,
+     "neerslag": 84
+    },
+    {
+     "max": 23.1,
+     "min": 14.8,
+     "neerslag": 95
+    },
+    {
+     "max": 25.8,
+     "min": 18.3,
+     "neerslag": 98
+    },
+    {
+     "max": 25.2,
+     "min": 17.9,
+     "neerslag": 94
+    },
+    {
+     "max": 22.5,
+     "min": 14.9,
+     "neerslag": 90
+    },
+    {
+     "max": 15.7,
+     "min": 9,
+     "neerslag": 111
+    },
+    {
+     "max": 8.9,
+     "min": 2.5,
+     "neerslag": 86
+    },
+    {
+     "max": 4.1,
+     "min": -1.6,
+     "neerslag": 92
+    }
+   ],
+   "zee": null
+  },
+  "charleston": {
+   "name": "Charleston",
+   "maanden": [
+    {
+     "max": 14.6,
+     "min": 6.5,
+     "neerslag": 82
+    },
+    {
+     "max": 16.7,
+     "min": 8.7,
+     "neerslag": 84
+    },
+    {
+     "max": 19.6,
+     "min": 11.6,
+     "neerslag": 77
+    },
+    {
+     "max": 22.9,
+     "min": 14.8,
+     "neerslag": 108
+    },
+    {
+     "max": 26.6,
+     "min": 19.4,
+     "neerslag": 89
+    },
+    {
+     "max": 29.4,
+     "min": 23.1,
+     "neerslag": 123
+    },
+    {
+     "max": 31,
+     "min": 24.9,
+     "neerslag": 124
+    },
+    {
+     "max": 29.9,
+     "min": 24.4,
+     "neerslag": 177
+    },
+    {
+     "max": 28.2,
+     "min": 22,
+     "neerslag": 150
+    },
+    {
+     "max": 24.6,
+     "min": 17.1,
+     "neerslag": 93
+    },
+    {
+     "max": 19.6,
+     "min": 11.7,
+     "neerslag": 82
+    },
+    {
+     "max": 16.5,
+     "min": 8.9,
+     "neerslag": 122
+    }
+   ],
+   "zee": [
+    11.4,
+    13.4,
+    16.3,
+    20.5,
+    24.5,
+    27.2,
+    30.2,
+    29.4,
+    26.8,
+    22.4,
+    18.6,
+    13.5
+   ]
+  },
+  "birmingham": {
+   "name": "Birmingham",
+   "maanden": [
+    {
+     "max": 6.8,
+     "min": 1.6,
+     "neerslag": 56
+    },
+    {
+     "max": 8,
+     "min": 2.2,
+     "neerslag": 59
+    },
+    {
+     "max": 9.6,
+     "min": 2.7,
+     "neerslag": 70
+    },
+    {
+     "max": 12.3,
+     "min": 3.6,
+     "neerslag": 49
+    },
+    {
+     "max": 15.9,
+     "min": 7.3,
+     "neerslag": 71
+    },
+    {
+     "max": 19.1,
+     "min": 10.4,
+     "neerslag": 73
+    },
+    {
+     "max": 20.7,
+     "min": 12.4,
+     "neerslag": 71
+    },
+    {
+     "max": 20.3,
+     "min": 12.3,
+     "neerslag": 68
+    },
+    {
+     "max": 17.9,
+     "min": 10.3,
+     "neerslag": 72
+    },
+    {
+     "max": 13.9,
+     "min": 7.8,
+     "neerslag": 80
+    },
+    {
+     "max": 9.6,
+     "min": 4.6,
+     "neerslag": 71
+    },
+    {
+     "max": 8.1,
+     "min": 3.6,
+     "neerslag": 76
+    }
+   ],
+   "zee": null
+  },
+  "glasgow": {
+   "name": "Glasgow",
+   "maanden": [
+    {
+     "max": 6.3,
+     "min": 1.3,
+     "neerslag": 117
+    },
+    {
+     "max": 7.2,
+     "min": 1.7,
+     "neerslag": 121
+    },
+    {
+     "max": 8.8,
+     "min": 2.1,
+     "neerslag": 100
+    },
+    {
+     "max": 11.3,
+     "min": 3.1,
+     "neerslag": 60
+    },
+    {
+     "max": 14.8,
+     "min": 6.7,
+     "neerslag": 81
+    },
+    {
+     "max": 17.3,
+     "min": 9.7,
+     "neerslag": 91
+    },
+    {
+     "max": 18.1,
+     "min": 11,
+     "neerslag": 112
+    },
+    {
+     "max": 17.7,
+     "min": 10.9,
+     "neerslag": 130
+    },
+    {
+     "max": 15.9,
+     "min": 9.2,
+     "neerslag": 100
+    },
+    {
+     "max": 12.5,
+     "min": 6.8,
+     "neerslag": 127
+    },
+    {
+     "max": 8.8,
+     "min": 3.6,
+     "neerslag": 108
+    },
+    {
+     "max": 7.2,
+     "min": 2.5,
+     "neerslag": 131
+    }
+   ],
+   "zee": null
+  },
+  "leeds": {
+   "name": "Leeds",
+   "maanden": [
+    {
+     "max": 6.8,
+     "min": 1.7,
+     "neerslag": 66
+    },
+    {
+     "max": 7.9,
+     "min": 2,
+     "neerslag": 78
+    },
+    {
+     "max": 9.5,
+     "min": 2.6,
+     "neerslag": 80
+    },
+    {
+     "max": 11.9,
+     "min": 3.6,
+     "neerslag": 51
+    },
+    {
+     "max": 15.4,
+     "min": 7.2,
+     "neerslag": 63
+    },
+    {
+     "max": 18.3,
+     "min": 10.1,
+     "neerslag": 72
+    },
+    {
+     "max": 19.9,
+     "min": 12.2,
+     "neerslag": 80
+    },
+    {
+     "max": 19.5,
+     "min": 12.2,
+     "neerslag": 74
+    },
+    {
+     "max": 17.3,
+     "min": 10.1,
+     "neerslag": 76
+    },
+    {
+     "max": 13.6,
+     "min": 7.6,
+     "neerslag": 90
+    },
+    {
+     "max": 9.5,
+     "min": 4.4,
+     "neerslag": 73
+    },
+    {
+     "max": 8,
+     "min": 3.3,
+     "neerslag": 83
+    }
+   ],
+   "zee": null
+  },
+  "bristol": {
+   "name": "Bristol",
+   "maanden": [
+    {
+     "max": 7.7,
+     "min": 2.3,
+     "neerslag": 71
+    },
+    {
+     "max": 8.7,
+     "min": 2.9,
+     "neerslag": 74
+    },
+    {
+     "max": 10.2,
+     "min": 3.6,
+     "neerslag": 83
+    },
+    {
+     "max": 12.9,
+     "min": 4.5,
+     "neerslag": 51
+    },
+    {
+     "max": 16.2,
+     "min": 8.1,
+     "neerslag": 71
+    },
+    {
+     "max": 19.2,
+     "min": 11.2,
+     "neerslag": 68
+    },
+    {
+     "max": 20.7,
+     "min": 13.2,
+     "neerslag": 71
+    },
+    {
+     "max": 20.2,
+     "min": 13,
+     "neerslag": 82
+    },
+    {
+     "max": 18.2,
+     "min": 11,
+     "neerslag": 87
+    },
+    {
+     "max": 14.6,
+     "min": 8.7,
+     "neerslag": 96
+    },
+    {
+     "max": 10.7,
+     "min": 5.5,
+     "neerslag": 83
+    },
+    {
+     "max": 9.1,
+     "min": 4.5,
+     "neerslag": 100
+    }
+   ],
+   "zee": null
+  },
+  "cardiff": {
+   "name": "Cardiff",
+   "maanden": [
+    {
+     "max": 8.1,
+     "min": 2.9,
+     "neerslag": 102
+    },
+    {
+     "max": 8.9,
+     "min": 3.4,
+     "neerslag": 106
+    },
+    {
+     "max": 10.4,
+     "min": 4.1,
+     "neerslag": 107
+    },
+    {
+     "max": 13.1,
+     "min": 5.3,
+     "neerslag": 66
+    },
+    {
+     "max": 16.3,
+     "min": 8.7,
+     "neerslag": 83
+    },
+    {
+     "max": 19.2,
+     "min": 11.6,
+     "neerslag": 66
+    },
+    {
+     "max": 20.6,
+     "min": 13.4,
+     "neerslag": 86
+    },
+    {
+     "max": 20.1,
+     "min": 13.3,
+     "neerslag": 101
+    },
+    {
+     "max": 18.2,
+     "min": 11.5,
+     "neerslag": 105
+    },
+    {
+     "max": 14.8,
+     "min": 9.2,
+     "neerslag": 138
+    },
+    {
+     "max": 11.1,
+     "min": 6,
+     "neerslag": 112
+    },
+    {
+     "max": 9.4,
+     "min": 4.9,
+     "neerslag": 143
+    }
+   ],
+   "zee": null
+  },
+  "belfast": {
+   "name": "Belfast",
+   "maanden": [
+    {
+     "max": 7.4,
+     "min": 2.9,
+     "neerslag": 68
+    },
+    {
+     "max": 8.1,
+     "min": 3.1,
+     "neerslag": 79
+    },
+    {
+     "max": 9.3,
+     "min": 3.3,
+     "neerslag": 82
+    },
+    {
+     "max": 11,
+     "min": 4.6,
+     "neerslag": 61
+    },
+    {
+     "max": 14.6,
+     "min": 7.5,
+     "neerslag": 70
+    },
+    {
+     "max": 17.1,
+     "min": 10.4,
+     "neerslag": 81
+    },
+    {
+     "max": 18.2,
+     "min": 11.6,
+     "neerslag": 100
+    },
+    {
+     "max": 18,
+     "min": 11.8,
+     "neerslag": 104
+    },
+    {
+     "max": 16.1,
+     "min": 10.3,
+     "neerslag": 87
+    },
+    {
+     "max": 13.2,
+     "min": 8.4,
+     "neerslag": 90
+    },
+    {
+     "max": 9.9,
+     "min": 5.4,
+     "neerslag": 89
+    },
+    {
+     "max": 8.4,
+     "min": 4.2,
+     "neerslag": 98
+    }
+   ],
+   "zee": null
+  },
+  "newcastle": {
+   "name": "Newcastle",
+   "maanden": [
+    {
+     "max": 6.9,
+     "min": 1.8,
+     "neerslag": 62
+    },
+    {
+     "max": 8,
+     "min": 2.1,
+     "neerslag": 60
+    },
+    {
+     "max": 9.6,
+     "min": 2.6,
+     "neerslag": 64
+    },
+    {
+     "max": 11.3,
+     "min": 3.6,
+     "neerslag": 49
+    },
+    {
+     "max": 15,
+     "min": 7.1,
+     "neerslag": 61
+    },
+    {
+     "max": 17.6,
+     "min": 9.9,
+     "neerslag": 70
+    },
+    {
+     "max": 19.5,
+     "min": 12,
+     "neerslag": 93
+    },
+    {
+     "max": 19.2,
+     "min": 12,
+     "neerslag": 74
+    },
+    {
+     "max": 16.9,
+     "min": 9.9,
+     "neerslag": 68
+    },
+    {
+     "max": 13.5,
+     "min": 7.6,
+     "neerslag": 84
+    },
+    {
+     "max": 9.5,
+     "min": 4.3,
+     "neerslag": 71
+    },
+    {
+     "max": 7.9,
+     "min": 2.9,
+     "neerslag": 80
+    }
+   ],
+   "zee": null
+  },
+  "aberdeen": {
+   "name": "Aberdeen",
+   "maanden": [
+    {
+     "max": 6.4,
+     "min": 2,
+     "neerslag": 67
+    },
+    {
+     "max": 7.1,
+     "min": 2.5,
+     "neerslag": 56
+    },
+    {
+     "max": 8.1,
+     "min": 3,
+     "neerslag": 65
+    },
+    {
+     "max": 9.4,
+     "min": 4.1,
+     "neerslag": 55
+    },
+    {
+     "max": 12.5,
+     "min": 6.9,
+     "neerslag": 61
+    },
+    {
+     "max": 15.1,
+     "min": 9.7,
+     "neerslag": 65
+    },
+    {
+     "max": 16.7,
+     "min": 11.5,
+     "neerslag": 93
+    },
+    {
+     "max": 16.8,
+     "min": 11.6,
+     "neerslag": 75
+    },
+    {
+     "max": 15.1,
+     "min": 10.1,
+     "neerslag": 63
+    },
+    {
+     "max": 12.4,
+     "min": 8,
+     "neerslag": 104
+    },
+    {
+     "max": 9.1,
+     "min": 4.9,
+     "neerslag": 86
+    },
+    {
+     "max": 7.4,
+     "min": 3.3,
+     "neerslag": 90
+    }
+   ],
+   "zee": null
+  },
+  "brighton": {
+   "name": "Brighton",
+   "maanden": [
+    {
+     "max": 8.1,
+     "min": 3.2,
+     "neerslag": 80
+    },
+    {
+     "max": 8.7,
+     "min": 4.1,
+     "neerslag": 70
+    },
+    {
+     "max": 10.1,
+     "min": 5,
+     "neerslag": 70
+    },
+    {
+     "max": 12.5,
+     "min": 5.8,
+     "neerslag": 48
+    },
+    {
+     "max": 15.8,
+     "min": 9.1,
+     "neerslag": 60
+    },
+    {
+     "max": 18.8,
+     "min": 12.4,
+     "neerslag": 63
+    },
+    {
+     "max": 20.4,
+     "min": 14.5,
+     "neerslag": 65
+    },
+    {
+     "max": 20.5,
+     "min": 14.6,
+     "neerslag": 78
+    },
+    {
+     "max": 18.7,
+     "min": 12.7,
+     "neerslag": 73
+    },
+    {
+     "max": 15.3,
+     "min": 10.4,
+     "neerslag": 109
+    },
+    {
+     "max": 11.5,
+     "min": 7,
+     "neerslag": 101
+    },
+    {
+     "max": 9.7,
+     "min": 5.7,
+     "neerslag": 103
+    }
+   ],
+   "zee": [
+    8.6,
+    8.3,
+    8.7,
+    10.7,
+    13.5,
+    16.4,
+    18.3,
+    19.3,
+    18.3,
+    16.1,
+    13.1,
+    10.4
+   ]
+  },
+  "cambridge": {
+   "name": "Cambridge",
+   "maanden": [
+    {
+     "max": 7.5,
+     "min": 1.7,
+     "neerslag": 50
+    },
+    {
+     "max": 9.1,
+     "min": 2.6,
+     "neerslag": 48
+    },
+    {
+     "max": 10.7,
+     "min": 3.5,
+     "neerslag": 55
+    },
+    {
+     "max": 13.3,
+     "min": 4.5,
+     "neerslag": 42
+    },
+    {
+     "max": 16.9,
+     "min": 8,
+     "neerslag": 60
+    },
+    {
+     "max": 20.3,
+     "min": 11.4,
+     "neerslag": 57
+    },
+    {
+     "max": 22.4,
+     "min": 13.6,
+     "neerslag": 66
+    },
+    {
+     "max": 22.4,
+     "min": 13.5,
+     "neerslag": 55
+    },
+    {
+     "max": 19.7,
+     "min": 11.3,
+     "neerslag": 62
+    },
+    {
+     "max": 15.4,
+     "min": 8.6,
+     "neerslag": 67
+    },
+    {
+     "max": 10.7,
+     "min": 5,
+     "neerslag": 54
+    },
+    {
+     "max": 9,
+     "min": 4,
+     "neerslag": 65
+    }
+   ],
+   "zee": null
+  },
+  "oxford": {
+   "name": "Oxford",
+   "maanden": [
+    {
+     "max": 7.4,
+     "min": 1.7,
+     "neerslag": 58
+    },
+    {
+     "max": 8.8,
+     "min": 2.4,
+     "neerslag": 54
+    },
+    {
+     "max": 10.4,
+     "min": 3.3,
+     "neerslag": 67
+    },
+    {
+     "max": 13.2,
+     "min": 4.3,
+     "neerslag": 44
+    },
+    {
+     "max": 16.7,
+     "min": 7.8,
+     "neerslag": 68
+    },
+    {
+     "max": 20,
+     "min": 11,
+     "neerslag": 58
+    },
+    {
+     "max": 21.8,
+     "min": 13.1,
+     "neerslag": 65
+    },
+    {
+     "max": 21.4,
+     "min": 12.9,
+     "neerslag": 62
+    },
+    {
+     "max": 19,
+     "min": 10.8,
+     "neerslag": 67
+    },
+    {
+     "max": 14.8,
+     "min": 8.3,
+     "neerslag": 82
+    },
+    {
+     "max": 10.5,
+     "min": 4.9,
+     "neerslag": 70
+    },
+    {
+     "max": 8.9,
+     "min": 4,
+     "neerslag": 69
+    }
+   ],
+   "zee": null
+  },
+  "southampton": {
+   "name": "Southampton",
+   "maanden": [
+    {
+     "max": 8.2,
+     "min": 2.4,
+     "neerslag": 73
+    },
+    {
+     "max": 9.2,
+     "min": 3.1,
+     "neerslag": 68
+    },
+    {
+     "max": 10.7,
+     "min": 4.2,
+     "neerslag": 77
+    },
+    {
+     "max": 13.5,
+     "min": 5.1,
+     "neerslag": 50
+    },
+    {
+     "max": 16.9,
+     "min": 8.4,
+     "neerslag": 67
+    },
+    {
+     "max": 20.1,
+     "min": 11.6,
+     "neerslag": 58
+    },
+    {
+     "max": 21.7,
+     "min": 13.6,
+     "neerslag": 57
+    },
+    {
+     "max": 21.4,
+     "min": 13.5,
+     "neerslag": 70
+    },
+    {
+     "max": 19.1,
+     "min": 11.5,
+     "neerslag": 73
+    },
+    {
+     "max": 15.4,
+     "min": 9.2,
+     "neerslag": 96
+    },
+    {
+     "max": 11.4,
+     "min": 5.8,
+     "neerslag": 83
+    },
+    {
+     "max": 9.7,
+     "min": 4.9,
+     "neerslag": 86
+    }
+   ],
+   "zee": null
+  },
+  "nottingham": {
+   "name": "Nottingham",
+   "maanden": [
+    {
+     "max": 7.1,
+     "min": 1.6,
+     "neerslag": 51
+    },
+    {
+     "max": 8.5,
+     "min": 2.2,
+     "neerslag": 56
+    },
+    {
+     "max": 10.1,
+     "min": 2.9,
+     "neerslag": 69
+    },
+    {
+     "max": 12.6,
+     "min": 3.9,
+     "neerslag": 46
+    },
+    {
+     "max": 16.2,
+     "min": 7.6,
+     "neerslag": 66
+    },
+    {
+     "max": 19.2,
+     "min": 10.7,
+     "neerslag": 67
+    },
+    {
+     "max": 21.1,
+     "min": 12.7,
+     "neerslag": 72
+    },
+    {
+     "max": 20.8,
+     "min": 12.6,
+     "neerslag": 68
+    },
+    {
+     "max": 18.3,
+     "min": 10.5,
+     "neerslag": 67
+    },
+    {
+     "max": 14.3,
+     "min": 8,
+     "neerslag": 79
+    },
+    {
+     "max": 9.9,
+     "min": 4.6,
+     "neerslag": 65
+    },
+    {
+     "max": 8.4,
+     "min": 3.6,
+     "neerslag": 69
+    }
+   ],
+   "zee": null
+  },
+  "sheffield": {
+   "name": "Sheffield",
+   "maanden": [
+    {
+     "max": 7,
+     "min": 1.9,
+     "neerslag": 59
+    },
+    {
+     "max": 8.2,
+     "min": 2.4,
+     "neerslag": 70
+    },
+    {
+     "max": 9.8,
+     "min": 2.8,
+     "neerslag": 75
+    },
+    {
+     "max": 12.3,
+     "min": 3.8,
+     "neerslag": 50
+    },
+    {
+     "max": 15.8,
+     "min": 7.5,
+     "neerslag": 60
+    },
+    {
+     "max": 18.7,
+     "min": 10.4,
+     "neerslag": 74
+    },
+    {
+     "max": 20.5,
+     "min": 12.5,
+     "neerslag": 73
+    },
+    {
+     "max": 20.1,
+     "min": 12.4,
+     "neerslag": 67
+    },
+    {
+     "max": 17.7,
+     "min": 10.4,
+     "neerslag": 71
+    },
+    {
+     "max": 14,
+     "min": 7.9,
+     "neerslag": 82
+    },
+    {
+     "max": 9.7,
+     "min": 4.7,
+     "neerslag": 76
+    },
+    {
+     "max": 8.2,
+     "min": 3.7,
+     "neerslag": 81
+    }
+   ],
+   "zee": null
+  },
+  "york": {
+   "name": "York",
+   "maanden": [
+    {
+     "max": 7.1,
+     "min": 1.5,
+     "neerslag": 54
+    },
+    {
+     "max": 8.5,
+     "min": 2.1,
+     "neerslag": 63
+    },
+    {
+     "max": 10.2,
+     "min": 2.8,
+     "neerslag": 63
+    },
+    {
+     "max": 12.4,
+     "min": 3.7,
+     "neerslag": 46
+    },
+    {
+     "max": 15.9,
+     "min": 7.3,
+     "neerslag": 61
+    },
+    {
+     "max": 18.8,
+     "min": 10.3,
+     "neerslag": 69
+    },
+    {
+     "max": 20.7,
+     "min": 12.4,
+     "neerslag": 77
+    },
+    {
+     "max": 20.4,
+     "min": 12.3,
+     "neerslag": 73
+    },
+    {
+     "max": 18,
+     "min": 10.3,
+     "neerslag": 69
+    },
+    {
+     "max": 14.2,
+     "min": 7.8,
+     "neerslag": 80
+    },
+    {
+     "max": 10,
+     "min": 4.4,
+     "neerslag": 63
+    },
+    {
+     "max": 8.2,
+     "min": 3.1,
+     "neerslag": 77
+    }
+   ],
+   "zee": null
   }
  }
 }

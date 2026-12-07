@@ -407,6 +407,118 @@
     {
       "nl": "/weer/kiruna/14-daagse-weersverwachting/",
       "en": "/weather/kiruna/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/manchester/",
+      "en": "/weather/manchester/"
+    },
+    {
+      "nl": "/weer/manchester/14-daagse-weersverwachting/",
+      "en": "/weather/manchester/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/birmingham/",
+      "en": "/weather/birmingham/"
+    },
+    {
+      "nl": "/weer/birmingham/14-daagse-weersverwachting/",
+      "en": "/weather/birmingham/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/glasgow/",
+      "en": "/weather/glasgow/"
+    },
+    {
+      "nl": "/weer/glasgow/14-daagse-weersverwachting/",
+      "en": "/weather/glasgow/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/liverpool/",
+      "en": "/weather/liverpool/"
+    },
+    {
+      "nl": "/weer/liverpool/14-daagse-weersverwachting/",
+      "en": "/weather/liverpool/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/leeds/",
+      "en": "/weather/leeds/"
+    },
+    {
+      "nl": "/weer/leeds/14-daagse-weersverwachting/",
+      "en": "/weather/leeds/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/bristol/",
+      "en": "/weather/bristol/"
+    },
+    {
+      "nl": "/weer/bristol/14-daagse-weersverwachting/",
+      "en": "/weather/bristol/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/cardiff/",
+      "en": "/weather/cardiff/"
+    },
+    {
+      "nl": "/weer/cardiff/14-daagse-weersverwachting/",
+      "en": "/weather/cardiff/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/belfast/",
+      "en": "/weather/belfast/"
+    },
+    {
+      "nl": "/weer/belfast/14-daagse-weersverwachting/",
+      "en": "/weather/belfast/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/newcastle/",
+      "en": "/weather/newcastle/"
+    },
+    {
+      "nl": "/weer/newcastle/14-daagse-weersverwachting/",
+      "en": "/weather/newcastle/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/brighton/",
+      "en": "/weather/brighton/"
+    },
+    {
+      "nl": "/weer/brighton/14-daagse-weersverwachting/",
+      "en": "/weather/brighton/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/cambridge/",
+      "en": "/weather/cambridge/"
+    },
+    {
+      "nl": "/weer/cambridge/14-daagse-weersverwachting/",
+      "en": "/weather/cambridge/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/oxford/",
+      "en": "/weather/oxford/"
+    },
+    {
+      "nl": "/weer/oxford/14-daagse-weersverwachting/",
+      "en": "/weather/oxford/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/inverness/",
+      "en": "/weather/inverness/"
+    },
+    {
+      "nl": "/weer/inverness/14-daagse-weersverwachting/",
+      "en": "/weather/inverness/14-day-forecast/"
+    },
+    {
+      "nl": "/weer/york/",
+      "en": "/weather/york/"
+    },
+    {
+      "nl": "/weer/york/14-daagse-weersverwachting/",
+      "en": "/weather/york/14-day-forecast/"
     }
   ]
 }

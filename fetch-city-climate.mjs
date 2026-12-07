@@ -26,7 +26,9 @@ const PLACES = {
   milan: { zee: false }, munich: { zee: false }, kyiv: { zee: false }, belgrade: { zee: false }, philadelphia: { zee: false },
   denver: { zee: false }, budapest: { zee: false }, bucharest: { zee: false }, 'washington-dc': { zee: false },
   calgary: { zee: false }, 'ho-chi-minh-city': { zee: false }, taipei: { zee: false },
-  brisbane: { zee: false }, seattle: { zee: false }, shanghai: { zee: false }
+  brisbane: { zee: false }, seattle: { zee: false }, shanghai: { zee: false },
+  // Mid-size US and UK cities (December 2026); checked against station normals; left out (rain or highs off): dallas, phoenix, san-diego, austin, nashville, portland, salt-lake-city, honolulu, baltimore, pittsburgh, sacramento, anchorage, manchester, liverpool, inverness.
+  'atlanta': { zee: false }, 'las-vegas': { zee: false }, 'orlando': { zee: false }, 'new-orleans': { zee: false }, 'minneapolis': { zee: false }, 'detroit': { zee: false }, 'charlotte': { zee: false }, 'san-antonio': { zee: false }, 'tampa': {}, 'kansas-city': { zee: false }, 'st-louis': { zee: false }, 'cleveland': { zee: false }, 'columbus': { zee: false }, 'indianapolis': { zee: false }, 'raleigh': { zee: false }, 'albuquerque': { zee: false }, 'buffalo': { zee: false }, 'charleston': {}, 'birmingham': { zee: false }, 'glasgow': { zee: false }, 'leeds': { zee: false }, 'bristol': { zee: false }, 'cardiff': { zee: false }, 'belfast': { zee: false }, 'newcastle': { zee: false }, 'aberdeen': { zee: false }, 'brighton': {}, 'cambridge': { zee: false }, 'oxford': { zee: false }, 'southampton': { zee: false }, 'nottingham': { zee: false }, 'sheffield': { zee: false }, 'york': { zee: false },
   // Left out after checking against station normals (model far too wet): Lima, Edinburgh, Reykjavik,
   // Mexico City, Medellín, Houston and Quito. Seattle and Shanghai have no usable sea grid cell.
 };
@@ -53,6 +55,15 @@ const airCacheFile = path.join(os.tmpdir(), 'landen-klimaat-cache-2015-01-01-202
 const airCache = fs.existsSync(airCacheFile) ? JSON.parse(fs.readFileSync(airCacheFile, 'utf8')) : {};
 const seaCacheFile = path.join(os.tmpdir(), 'weathertell-zee-cache-2023-2025.json');
 const seaCache = fs.existsSync(seaCacheFile) ? JSON.parse(fs.readFileSync(seaCacheFile, 'utf8')) : {};
+
+// Reuse cities already in data/city-climate.json, so only new cities hit the API when the tmp cache is empty.
+const existingFile = path.join(root, 'data', 'city-climate.json');
+if (fs.existsSync(existingFile)) {
+  for (const [slug, p] of Object.entries(JSON.parse(fs.readFileSync(existingFile, 'utf8')).plaatsen || {})) {
+    airCache[slug] = { slug, name: p.name, maanden: p.maanden };
+    if (p.zee) seaCache[slug] = p.zee;
+  }
+}
 
 const out = { periode: '2015-2024', zeePeriode: '2023-2025', bron: 'ERA5 reanalysis via Open-Meteo', plaatsen: {} };
 for (const [slug, opts] of Object.entries(PLACES)) {
