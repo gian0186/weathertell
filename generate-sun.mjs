@@ -60,5 +60,13 @@ const rows = Array.from({ length: 14 }, (_, i) => {
   return `<tr><td>${i === 0 ? 'Today' : `${days[d.getUTCDay()].slice(0, 3)} ${months[d.getUTCMonth()].slice(0, 3)} ${d.getUTCDate()}`}</td><td>${hm(x.rise, tzL)}</td><td>${hm(x.set, tzL)}</td><td>${lenText(len(x))}</td></tr>`;
 }).join('');
 rep(/<tbody id="sunDaysTable">[\s\S]*?<\/tbody>/, `<tbody id="sunDaysTable">${rows}</tbody>`, 'table');
+// Month table (the 15th of each of the next 12 months), the art label and the status line, as sun.js shows them.
+const months12 = Array.from({ length: 12 }, (_, i) => {
+  const d = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth() + i, 15, 12)); const x = info(places.london, d);
+  return `<tr><td>${months[d.getUTCMonth()]} ${d.getUTCFullYear()}</td><td>${hm(x.rise, tzL)}</td><td>${hm(x.set, tzL)}</td><td>${lenText(len(x))}</td></tr>`;
+}).join('');
+rep(/<tbody id="sunMonthsTable">[\s\S]*?<\/tbody>/, `<tbody id="sunMonthsTable">${months12}</tbody>`, 'months');
+rep(/<strong id="sunArtLabel">[^<]*<\/strong>/, `<strong id="sunArtLabel">sunset ${hm(L.set, tzL)}</strong>`, 'art label');
+rep(/<span id="sunUpdatedText">[^<]*<\/span>/, '<span id="sunUpdatedText">Times for London</span>', 'updated');
 fs.writeFileSync(file, h, 'utf8');
 console.log(`Sun today: London ${hm(L.rise, tzL)}-${hm(L.set, tzL)}, New York ${hm(Y.rise, tzY)}-${hm(Y.set, tzY)}`);
