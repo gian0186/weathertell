@@ -1610,6 +1610,7 @@ const postDateBySlug = Object.fromEntries(posts.map(p => [p.slug, p.dateModified
 const sitemapUrls = [
   { loc: 'https://www.weathertell.com/', lastmod: today, changefreq: 'daily', priority: '1.0' },
   ...weatherSlugs.map(slug => ({ loc: `https://www.weathertell.com/weather/${slug}/`, lastmod: today, changefreq: 'hourly', priority: '0.8' })),
+  ...weatherSlugs.filter(slug => fs.existsSync(path.join(root, 'weather', slug, '14-day-forecast', 'index.html'))).map(slug => ({ loc: `https://www.weathertell.com/weather/${slug}/14-day-forecast/`, lastmod: today, changefreq: 'daily', priority: '0.7' })),
   { loc: 'https://www.weathertell.com/locations/', lastmod: today, changefreq: 'weekly', priority: '0.7' },
   { loc: 'https://www.weathertell.com/sunrise-sunset/', lastmod: today, changefreq: 'weekly', priority: '0.7' },
   { loc: 'https://www.weathertell.com/7-day-forecast/', lastmod: today, changefreq: 'daily', priority: '0.8' },

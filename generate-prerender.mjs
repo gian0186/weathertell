@@ -12,7 +12,13 @@ import path from 'node:path';
 const root = process.cwd();
 const read = rel => fs.readFileSync(path.join(root, rel), 'utf8');
 const write = (rel, html) => fs.writeFileSync(path.join(root, rel), html, 'utf8');
-const getJson = async url => { const r = await fetch(url, { signal: AbortSignal.timeout(60000) }); if (!r.ok) throw new Error(`${r.status} ${url.slice(0, 60)}`); return r.json(); };
+// Up to 3 attempts: Open-Meteo sometimes answers 429/503 for a moment.
+const getJson = async url => {
+  for (let attempt = 1; ; attempt++) {
+    try { const r = await fetch(url, { signal: AbortSignal.timeout(60000) }); if (!r.ok) throw new Error(`${r.status} ${url.slice(0, 60)}`); return await r.json(); }
+    catch (e) { if (attempt >= 3) throw e; await new Promise(res => setTimeout(res, 15000 * attempt)); }
+  }
+};
 const dirs = d => fs.existsSync(path.join(root, d)) ? fs.readdirSync(path.join(root, d), { withFileTypes: true }).filter(e => e.isDirectory() && fs.existsSync(path.join(root, d, e.name, 'index.html'))).map(e => `${d}/${e.name}/index.html`) : [];
 
 const labels = { 0: 'Sunny', 1: 'Mostly sunny', 2: 'Partly cloudy', 3: 'Cloudy', 45: 'Foggy', 48: 'Foggy', 51: 'Light drizzle', 53: 'Drizzle', 55: 'Drizzle', 56: 'Freezing drizzle', 57: 'Freezing drizzle', 61: 'Light rain', 63: 'Rain', 65: 'Heavy rain', 66: 'Freezing rain', 67: 'Freezing rain', 71: 'Light snow', 73: 'Snow', 75: 'Heavy snow', 77: 'Snow', 80: 'Showers', 81: 'Showers', 82: 'Heavy showers', 85: 'Snow showers', 86: 'Snow showers', 95: 'Thunderstorm', 96: 'Thunderstorm', 99: 'Thunderstorm' };
@@ -75,7 +81,7 @@ const fillWeather = (html, city, d) => {
 if (!process.env.SKIP_FORECAST) {
   // 1. Forecast pages.
   try {
-    const pages = ['index.html', '7-day-forecast/index.html', '14-day-forecast/index.html', 'weekend-forecast/index.html', ...dirs('weather')].filter(r => fs.existsSync(path.join(root, r)));
+    const pages = ['index.html', '7-day-forecast/index.html', '14-day-forecast/index.html', 'weekend-forecast/index.html', ...dirs('weather'), ...dirs('weather').map(r => r.replace('/index.html', '/14-day-forecast/index.html'))].filter(r => fs.existsSync(path.join(root, r)));
     const items = pages.map(rel => {
       const html = read(rel), body = (html.match(/<body[^>]*>/) || [''])[0];
       const a = k => (body.match(new RegExp(`data-${k}="([^"]*)"`)) || [])[1];

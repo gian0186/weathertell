@@ -245,3 +245,11 @@ a.back-to-blog:hover { background: var(--teal); }
 .forecast-toggle:hover { border-color: var(--teal); }
 @media (max-width: 700px) { .forecast-desc, .forecast-summary .forecast-meta { display: none; } .forecast-summary .temp-range { flex: 1; } }
 @media (max-width: 480px) { .forecast-summary { gap: 10px; padding: 12px; } .forecast-summary .day { flex: 0 0 60px; font-size: 12px; } }
+.forecast-more { margin: 18px 0 0; font-size: 14px; font-weight: 700; }
+.forecast-more a { color: #0d54c9; text-decoration: none; }
+.forecast-more a:hover { text-decoration: underline; }
+.certainty { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.certainty.is-high { background: #dff3e4; color: #1d6b35; }
+.certainty.is-mid { background: #e6f0fd; color: #0d54c9; }
+.certainty.is-low { background: #fdf1dc; color: #8a5a00; }
+.certainty.is-trend { background: #eceeed; color: #5f6b66; }
