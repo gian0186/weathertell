@@ -1,0 +1,392 @@
+[
+ [
+  "soelden",
+  "Sölden",
+  "Austria",
+  "Tyrol",
+  46.966,
+  11.009,
+  1350,
+  "in the Ötztal valley and is known for its glacier ski area with slopes above 3,000 metres, so the season starts early here"
+ ],
+ [
+  "ischgl",
+  "Ischgl",
+  "Austria",
+  "Tyrol",
+  47.013,
+  10.29,
+  1400,
+  "in the Paznaun valley, linked to Samnaun in Switzerland in the cross-border Silvretta Arena"
+ ],
+ [
+  "sankt-anton",
+  "St. Anton am Arlberg",
+  "Austria",
+  "Tyrol",
+  47.129,
+  10.265,
+  1300,
+  "on the Arlberg, an area known for heavy snowfall and off-piste skiing"
+ ],
+ [
+  "lech",
+  "Lech",
+  "Austria",
+  "Vorarlberg",
+  47.209,
+  10.142,
+  1450,
+  "on the Arlberg in Vorarlberg, linked with Zürs and St. Anton in the Ski Arlberg area"
+ ],
+ [
+  "kitzbuhel",
+  "Kitzbühel",
+  "Austria",
+  "Tyrol",
+  47.446,
+  12.392,
+  760,
+  "a historic town in Tyrol famous for the Hahnenkamm race; it sits fairly low, so temperature matters a lot here"
+ ],
+ [
+  "mayrhofen",
+  "Mayrhofen",
+  "Austria",
+  "Tyrol",
+  47.166,
+  11.858,
+  630,
+  "in the Zillertal, with the Penken and the Ahorn as its best-known ski mountains"
+ ],
+ [
+  "zell-am-see",
+  "Zell am See",
+  "Austria",
+  "Salzburg",
+  47.325,
+  12.795,
+  750,
+  "on a lake in the Salzburg region, close to the Kaprun glacier on the Kitzsteinhorn"
+ ],
+ [
+  "saalbach-hinterglemm",
+  "Saalbach-Hinterglemm",
+  "Austria",
+  "Salzburg",
+  47.39,
+  12.636,
+  1000,
+  "in the Salzburg region and is known as a large linked ski area with slopes on both sides of the valley"
+ ],
+ [
+  "schladming",
+  "Schladming",
+  "Austria",
+  "Styria",
+  47.393,
+  13.688,
+  745,
+  "in Styria, part of Ski amadé and is known for the floodlit World Cup night races on the Planai"
+ ],
+ [
+  "flachau",
+  "Flachau",
+  "Austria",
+  "Salzburg",
+  47.335,
+  13.393,
+  930,
+  "in the Salzburg region, part of the large Ski amadé area"
+ ],
+ [
+  "serfaus",
+  "Serfaus",
+  "Austria",
+  "Tyrol",
+  47.04,
+  10.61,
+  1430,
+  "on a sunny plateau in Tyrol, part of Serfaus-Fiss-Ladis and is known as a car-free village"
+ ],
+ [
+  "gerlos",
+  "Gerlos",
+  "Austria",
+  "Tyrol",
+  47.226,
+  12.033,
+  1250,
+  "on the pass between Tyrol and Salzburg, part of the Zillertal Arena"
+ ],
+ [
+  "stubaital",
+  "Neustift (Stubaital)",
+  "Austria",
+  "Tyrol",
+  47.11,
+  11.31,
+  1000,
+  "in the Stubai valley near Innsbruck, with the Stubai Glacier as its high-altitude ski area"
+ ],
+ [
+  "zermatt",
+  "Zermatt",
+  "Switzerland",
+  "Valais",
+  46.0207,
+  7.7491,
+  1600,
+  "at the foot of the Matterhorn, with a glacier ski area where you can ski for most of the year"
+ ],
+ [
+  "davos",
+  "Davos",
+  "Switzerland",
+  "Graubünden",
+  46.8043,
+  9.8368,
+  1560,
+  "one of the highest towns in Europe, with several ski mountains such as the Parsenn and the Jakobshorn"
+ ],
+ [
+  "st-moritz",
+  "St. Moritz",
+  "Switzerland",
+  "Graubünden",
+  46.4908,
+  9.8355,
+  1800,
+  "in the Engadin valley and is known for its sunshine and high altitude"
+ ],
+ [
+  "grindelwald",
+  "Grindelwald",
+  "Switzerland",
+  "Bern",
+  46.6244,
+  8.0414,
+  1035,
+  "at the foot of the Eiger in the Bernese Alps, part of the Jungfrau ski region"
+ ],
+ [
+  "verbier",
+  "Verbier",
+  "Switzerland",
+  "Valais",
+  46.096,
+  7.228,
+  1500,
+  "in the Swiss canton of Valais and part of the large 4 Vallées ski area"
+ ],
+ [
+  "saas-fee",
+  "Saas-Fee",
+  "Switzerland",
+  "Valais",
+  46.109,
+  7.927,
+  1800,
+  "a car-free village in Valais, surrounded by 4,000-metre peaks and with a glacier ski area"
+ ],
+ [
+  "laax",
+  "Laax",
+  "Switzerland",
+  "Graubünden",
+  46.806,
+  9.259,
+  1020,
+  "in Graubünden, part of Flims Laax Falera and is known for its snow parks"
+ ],
+ [
+  "andermatt",
+  "Andermatt",
+  "Switzerland",
+  "Uri",
+  46.635,
+  8.594,
+  1440,
+  "by the Gotthard Pass in central Switzerland, linked with Sedrun in Andermatt-Sedrun"
+ ],
+ [
+  "engelberg",
+  "Engelberg",
+  "Switzerland",
+  "Obwalden",
+  46.819,
+  8.402,
+  1000,
+  "in central Switzerland, at the foot of the Titlis with a glacier at over 3,000 metres"
+ ],
+ [
+  "wengen",
+  "Wengen",
+  "Switzerland",
+  "Bern",
+  46.606,
+  7.921,
+  1270,
+  "in the Bernese Alps, known for the Lauberhorn race and reached car-free by train"
+ ],
+ [
+  "val-thorens",
+  "Val Thorens",
+  "France",
+  "Savoie",
+  45.298,
+  6.58,
+  2300,
+  "the highest ski village in Europe, part of Les 3 Vallées, with a long and snow-sure season"
+ ],
+ [
+  "tignes",
+  "Tignes",
+  "France",
+  "Savoie",
+  45.469,
+  6.906,
+  2100,
+  "high up in the French Alps, sharing the Espace Killy ski area with Val d'Isère and with a glacier"
+ ],
+ [
+  "val-d-isere",
+  "Val d'Isère",
+  "France",
+  "Savoie",
+  45.448,
+  6.98,
+  1850,
+  "in the Tarentaise valley, known for its World Cup race and linked to Tignes in the Espace Killy"
+ ],
+ [
+  "chamonix",
+  "Chamonix",
+  "France",
+  "Haute-Savoie",
+  45.9237,
+  6.8694,
+  1035,
+  "at the foot of Mont Blanc, known for off-piste and high-mountain routes such as the Vallée Blanche"
+ ],
+ [
+  "les-deux-alpes",
+  "Les Deux Alpes",
+  "France",
+  "Isère",
+  45.011,
+  6.123,
+  1650,
+  "in the French Alps, with a glacier where you can ski into the summer"
+ ],
+ [
+  "meribel",
+  "Méribel",
+  "France",
+  "Savoie",
+  45.397,
+  6.565,
+  1450,
+  "at the heart of Les 3 Vallées, one of the largest linked ski areas in the world"
+ ],
+ [
+  "courchevel",
+  "Courchevel",
+  "France",
+  "Savoie",
+  45.415,
+  6.634,
+  1850,
+  "in Les 3 Vallées, known as an upmarket ski resort with slopes at several altitudes"
+ ],
+ [
+  "la-plagne",
+  "La Plagne",
+  "France",
+  "Savoie",
+  45.507,
+  6.677,
+  2000,
+  "in the Tarentaise valley, part of Paradiski together with Les Arcs"
+ ],
+ [
+  "alpe-d-huez",
+  "L'Alpe d'Huez",
+  "France",
+  "Isère",
+  45.092,
+  6.07,
+  1860,
+  "a sunny, high ski resort in the French Alps, also famous from the Tour de France"
+ ],
+ [
+  "cortina-d-ampezzo",
+  "Cortina d'Ampezzo",
+  "Italy",
+  "Veneto",
+  46.537,
+  12.135,
+  1220,
+  "in the Dolomites, a stylish winter resort and co-host of the 2026 Winter Olympics"
+ ],
+ [
+  "livigno",
+  "Livigno",
+  "Italy",
+  "Lombardy",
+  46.538,
+  10.135,
+  1815,
+  "high up in the Italian Alps, known for its duty-free shopping and long season"
+ ],
+ [
+  "val-gardena",
+  "Val Gardena (Selva)",
+  "Italy",
+  "South Tyrol",
+  46.558,
+  11.758,
+  1560,
+  "in the Dolomites, linked to the Sella Ronda and part of Dolomiti Superski"
+ ],
+ [
+  "cervinia",
+  "Cervinia",
+  "Italy",
+  "Aosta Valley",
+  45.934,
+  7.63,
+  2050,
+  "on the Italian side of the Matterhorn, linked with Zermatt in Switzerland"
+ ],
+ [
+  "courmayeur",
+  "Courmayeur",
+  "Italy",
+  "Aosta Valley",
+  45.797,
+  6.97,
+  1225,
+  "on the Italian side of Mont Blanc, known for its sunshine and off-piste options"
+ ],
+ [
+  "garmisch-partenkirchen",
+  "Garmisch-Partenkirchen",
+  "Germany",
+  "Bavaria",
+  47.492,
+  11.095,
+  708,
+  "in Bavaria, below the Zugspitze, the highest mountain in Germany"
+ ],
+ [
+  "oberstdorf",
+  "Oberstdorf",
+  "Germany",
+  "Bavaria",
+  47.409,
+  10.279,
+  810,
+  "in the Allgäu, known for the Nebelhorn and its large ski jumps"
+ ]
+]

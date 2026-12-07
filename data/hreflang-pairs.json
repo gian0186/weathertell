@@ -519,6 +519,166 @@
     {
       "nl": "/weer/york/14-daagse-weersverwachting/",
       "en": "/weather/york/14-day-forecast/"
+    },
+    {
+      "nl": "/wintersport/",
+      "en": "/ski-resorts/"
+    },
+    {
+      "nl": "/wintersport/soelden/",
+      "en": "/ski-resorts/soelden/"
+    },
+    {
+      "nl": "/wintersport/ischgl/",
+      "en": "/ski-resorts/ischgl/"
+    },
+    {
+      "nl": "/wintersport/sankt-anton/",
+      "en": "/ski-resorts/sankt-anton/"
+    },
+    {
+      "nl": "/wintersport/lech/",
+      "en": "/ski-resorts/lech/"
+    },
+    {
+      "nl": "/wintersport/kitzbuhel/",
+      "en": "/ski-resorts/kitzbuhel/"
+    },
+    {
+      "nl": "/wintersport/mayrhofen/",
+      "en": "/ski-resorts/mayrhofen/"
+    },
+    {
+      "nl": "/wintersport/zell-am-see/",
+      "en": "/ski-resorts/zell-am-see/"
+    },
+    {
+      "nl": "/wintersport/saalbach-hinterglemm/",
+      "en": "/ski-resorts/saalbach-hinterglemm/"
+    },
+    {
+      "nl": "/wintersport/schladming/",
+      "en": "/ski-resorts/schladming/"
+    },
+    {
+      "nl": "/wintersport/flachau/",
+      "en": "/ski-resorts/flachau/"
+    },
+    {
+      "nl": "/wintersport/serfaus/",
+      "en": "/ski-resorts/serfaus/"
+    },
+    {
+      "nl": "/wintersport/gerlos/",
+      "en": "/ski-resorts/gerlos/"
+    },
+    {
+      "nl": "/wintersport/stubaital/",
+      "en": "/ski-resorts/stubaital/"
+    },
+    {
+      "nl": "/wintersport/zermatt/",
+      "en": "/ski-resorts/zermatt/"
+    },
+    {
+      "nl": "/wintersport/davos/",
+      "en": "/ski-resorts/davos/"
+    },
+    {
+      "nl": "/wintersport/st-moritz/",
+      "en": "/ski-resorts/st-moritz/"
+    },
+    {
+      "nl": "/wintersport/grindelwald/",
+      "en": "/ski-resorts/grindelwald/"
+    },
+    {
+      "nl": "/wintersport/verbier/",
+      "en": "/ski-resorts/verbier/"
+    },
+    {
+      "nl": "/wintersport/saas-fee/",
+      "en": "/ski-resorts/saas-fee/"
+    },
+    {
+      "nl": "/wintersport/laax/",
+      "en": "/ski-resorts/laax/"
+    },
+    {
+      "nl": "/wintersport/andermatt/",
+      "en": "/ski-resorts/andermatt/"
+    },
+    {
+      "nl": "/wintersport/engelberg/",
+      "en": "/ski-resorts/engelberg/"
+    },
+    {
+      "nl": "/wintersport/wengen/",
+      "en": "/ski-resorts/wengen/"
+    },
+    {
+      "nl": "/wintersport/val-thorens/",
+      "en": "/ski-resorts/val-thorens/"
+    },
+    {
+      "nl": "/wintersport/tignes/",
+      "en": "/ski-resorts/tignes/"
+    },
+    {
+      "nl": "/wintersport/val-d-isere/",
+      "en": "/ski-resorts/val-d-isere/"
+    },
+    {
+      "nl": "/wintersport/chamonix/",
+      "en": "/ski-resorts/chamonix/"
+    },
+    {
+      "nl": "/wintersport/les-deux-alpes/",
+      "en": "/ski-resorts/les-deux-alpes/"
+    },
+    {
+      "nl": "/wintersport/meribel/",
+      "en": "/ski-resorts/meribel/"
+    },
+    {
+      "nl": "/wintersport/courchevel/",
+      "en": "/ski-resorts/courchevel/"
+    },
+    {
+      "nl": "/wintersport/la-plagne/",
+      "en": "/ski-resorts/la-plagne/"
+    },
+    {
+      "nl": "/wintersport/alpe-d-huez/",
+      "en": "/ski-resorts/alpe-d-huez/"
+    },
+    {
+      "nl": "/wintersport/cortina-d-ampezzo/",
+      "en": "/ski-resorts/cortina-d-ampezzo/"
+    },
+    {
+      "nl": "/wintersport/livigno/",
+      "en": "/ski-resorts/livigno/"
+    },
+    {
+      "nl": "/wintersport/val-gardena/",
+      "en": "/ski-resorts/val-gardena/"
+    },
+    {
+      "nl": "/wintersport/cervinia/",
+      "en": "/ski-resorts/cervinia/"
+    },
+    {
+      "nl": "/wintersport/courmayeur/",
+      "en": "/ski-resorts/courmayeur/"
+    },
+    {
+      "nl": "/wintersport/garmisch-partenkirchen/",
+      "en": "/ski-resorts/garmisch-partenkirchen/"
+    },
+    {
+      "nl": "/wintersport/oberstdorf/",
+      "en": "/ski-resorts/oberstdorf/"
     }
   ]
 }

@@ -3,6 +3,6 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "build": "node generate-forecast14.mjs && node generate-weather-by-month.mjs && node generate-prerender.mjs && node generate-sun.mjs && node generate-blog.mjs && node apply-hreflang.mjs"
+    "build": "node generate-forecast14.mjs && node generate-weather-by-month.mjs && node generate-ski.mjs && node generate-prerender.mjs && node generate-sun.mjs && node generate-blog.mjs && node apply-hreflang.mjs"
   }
 }
