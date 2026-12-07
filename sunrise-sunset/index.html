@@ -6,12 +6,12 @@
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="manifest" href="/manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="WeatherTell"><script defer src="/pwa.js"></script><script defer src="../analytics.js"></script>
   <meta name="theme-color" content="#0a2a5c">
-  <title>Sunrise and Sunset Times | WeatherTell.com</title>
-  <meta name="description" content="Check exact sunrise, sunset and daylight times for any city in the world: today, the next 14 days, and month by month through the year.">
+  <title>Sunrise and Sunset Times Today: When Does It Get Dark? | WeatherTell.com</title>
+  <meta name="description" content="Today the sun rises at 7:51 a.m. and sets at 3:52 p.m. in London, and rises at 7:06 a.m. and sets at 4:28 p.m. in New York. Check your city.">
   <link rel="canonical" href="https://www.weathertell.com/sunrise-sunset/">
   <meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:site_name" content="WeatherTell.com">
   <meta property="og:title" content="Sunrise and Sunset Times | WeatherTell.com">
-  <meta property="og:description" content="Check exact sunrise, sunset and daylight times for any city in the world: today, the next 14 days, and month by month through the year.">
+  <meta property="og:description" content="Today the sun rises at 7:51 a.m. and sets at 3:52 p.m. in London, and rises at 7:06 a.m. and sets at 4:28 p.m. in New York. Check your city.">
   <meta property="og:url" content="https://www.weathertell.com/sunrise-sunset/">
   <meta property="og:image" content="https://www.weathertell.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -54,7 +54,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-line"></span> sunrise &amp; sunset</p>
           <h1>What time does it get <em>light and dark</em>?</h1>
-          <p class="hero-intro">See exact sunrise, sunset and daylight times for any city in the world, from today through the whole year ahead.</p>
+          <p class="hero-intro"><!-- sun-today -->Today, Monday, December 7, it gets light in London at 7:11 a.m. and the sun rises at 7:51 a.m.; it sets at 3:52 p.m., and by 4:31 p.m. it is dark. In New York the sun rises at 7:06 a.m. and sets at 4:28 p.m. local time. Search your own city for exact times, the next 14 days and the whole year.<!-- /sun-today --></p>
           <form class="search-form" id="sunSearchForm" role="search">
             <label class="sr-only" for="sunLocationSearch">Search for a place</label>
             <span class="search-icon" aria-hidden="true">⌕</span>
@@ -74,14 +74,14 @@
 
       <section class="weather-panel" id="sunToday" aria-live="polite">
         <div class="panel-heading">
-          <div><p class="section-kicker">today in <span id="sunLocationName">London</span></p><h2 id="sunDateLabel">–</h2></div>
+          <div><p class="section-kicker">today in <span id="sunLocationName">London</span></p><h2 id="sunDateLabel">Monday, December 7</h2></div>
           <div class="updated"><span class="status-dot"></span><span id="sunUpdatedText">Loading data...</span></div>
         </div>
         <div class="sun-stats">
-          <div class="daylight"><span class="daylight-icon">☀</span><div><span>Sunrise</span><strong id="sunRiseValue">--:--</strong></div></div>
-          <div class="daylight"><span class="daylight-icon">☾</span><div><span>Sunset</span><strong id="sunSetValue">--:--</strong></div></div>
-          <div class="daylight"><span class="daylight-icon">◐</span><div><span>Daylight</span><strong id="sunDaylightValue">--h --m</strong></div></div>
-          <div class="daylight"><span class="daylight-icon">✦</span><div><span>Fully dark by</span><strong id="sunDuskValue">--:--</strong></div></div>
+          <div class="daylight"><span class="daylight-icon">☀</span><div><span>Sunrise</span><strong id="sunRiseValue">07:51</strong></div></div>
+          <div class="daylight"><span class="daylight-icon">☾</span><div><span>Sunset</span><strong id="sunSetValue">15:52</strong></div></div>
+          <div class="daylight"><span class="daylight-icon">◐</span><div><span>Daylight</span><strong id="sunDaylightValue">8h 01m</strong></div></div>
+          <div class="daylight"><span class="daylight-icon">✦</span><div><span>Fully dark by</span><strong id="sunDuskValue">16:31</strong></div></div>
         </div>
       </section>
 
@@ -92,7 +92,7 @@
         <div class="sun-table-wrap">
           <table class="sun-table">
             <thead><tr><th>Date</th><th>Sunrise</th><th>Sunset</th><th>Daylight</th></tr></thead>
-            <tbody id="sunDaysTable"><tr><td colspan="4">Loading data...</td></tr></tbody>
+            <tbody id="sunDaysTable"><tr><td>Today</td><td>07:51</td><td>15:52</td><td>8h 01m</td></tr><tr><td>Tue Dec 8</td><td>07:52</td><td>15:51</td><td>8h 00m</td></tr><tr><td>Wed Dec 9</td><td>07:53</td><td>15:51</td><td>7h 58m</td></tr><tr><td>Thu Dec 10</td><td>07:54</td><td>15:51</td><td>7h 57m</td></tr><tr><td>Fri Dec 11</td><td>07:55</td><td>15:51</td><td>7h 56m</td></tr><tr><td>Sat Dec 12</td><td>07:56</td><td>15:51</td><td>7h 55m</td></tr><tr><td>Sun Dec 13</td><td>07:57</td><td>15:51</td><td>7h 54m</td></tr><tr><td>Mon Dec 14</td><td>07:58</td><td>15:51</td><td>7h 53m</td></tr><tr><td>Tue Dec 15</td><td>07:59</td><td>15:51</td><td>7h 52m</td></tr><tr><td>Wed Dec 16</td><td>08:00</td><td>15:51</td><td>7h 51m</td></tr><tr><td>Thu Dec 17</td><td>08:01</td><td>15:51</td><td>7h 51m</td></tr><tr><td>Fri Dec 18</td><td>08:01</td><td>15:52</td><td>7h 50m</td></tr><tr><td>Sat Dec 19</td><td>08:02</td><td>15:52</td><td>7h 50m</td></tr><tr><td>Sun Dec 20</td><td>08:03</td><td>15:52</td><td>7h 50m</td></tr></tbody>
           </table>
         </div>
         <p class="rain-hint">Times are based on live weather model data from Open-Meteo for the selected place.</p>

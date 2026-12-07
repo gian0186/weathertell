@@ -3,6 +3,6 @@
   "private": true,
   "version": "1.0.0",
   "scripts": {
-    "build": "node generate-blog.mjs && node apply-hreflang.mjs"
+    "build": "node generate-sun.mjs && node generate-blog.mjs && node apply-hreflang.mjs"
   }
 }
