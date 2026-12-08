@@ -679,6 +679,11 @@
     {
       "nl": "/wintersport/oberstdorf/",
       "en": "/ski-resorts/oberstdorf/"
+    },
+    {
+      "nl": "/blog/sneeuw-alpen-kerstvakantie-2026/",
+      "en": "/blog/alps-snow-christmas-2026/",
+      "from": "2026-12-09"
     }
   ]
 }
