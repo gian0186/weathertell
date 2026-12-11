@@ -1,0 +1,29 @@
+# Nightly rebuild of the site on Vercel, so scheduled blog posts go live and forecasts and KNMI data are refreshed
+# without a git push. Backup for the Vercel cron (/api/trigger-scheduled-publish), which does the same.
+# Needs the repository secret VERCEL_DEPLOY_HOOK_URL (Vercel: Settings > Git > Deploy Hooks, branch main).
+name: Nightly deploy
+
+on:
+  schedule:
+    # 00:10 UTC: after midnight UTC, because generate-blog.mjs publishes posts by their UTC date.
+    # GitHub may start scheduled runs a little late; that is fine here.
+    - cron: '10 0 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Trigger the Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::error::Secret VERCEL_DEPLOY_HOOK_URL is not set (GitHub: Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          curl --fail --silent --show-error --retry 3 --retry-delay 20 -X POST "$HOOK" > /dev/null
+          echo "Deploy hook triggered."
