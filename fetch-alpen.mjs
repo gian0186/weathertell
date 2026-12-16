@@ -14,7 +14,10 @@ const resorts = fs.readdirSync(path.join(root, map), { withFileTypes: true }).fi
 }).filter(Boolean);
 if (resorts.length < 30) throw new Error(`te weinig skigebieden (${resorts.length})`);
 const q = k => resorts.map(r => r[k]).join(',');
-const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q('lat')}&longitude=${q('lon')}&elevation=${resorts.map(() => 2000).join(',')}&daily=snowfall_sum&forecast_days=14&timezone=Europe%2FAmsterdam`, { signal: AbortSignal.timeout(60000) });
+const haal = () => fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q('lat')}&longitude=${q('lon')}&elevation=${resorts.map(() => 2000).join(',')}&daily=snowfall_sum&forecast_days=14&timezone=Europe%2FAmsterdam`, { signal: AbortSignal.timeout(60000) });
+// The build asks Open-Meteo a lot in a short time; on 'too many requests' wait for the next minute and try again.
+let res = await haal();
+for (let i = 0; i < 2 && res.status === 429; i++) { console.log('alpen: 429, over 65 seconden opnieuw'); await new Promise(r => setTimeout(r, 65000)); res = await haal(); }
 const j = await res.json();
 if (!res.ok || !Array.isArray(j) || j.length !== resorts.length) throw new Error(`Open-Meteo ${res.status}`);
 const st = await (await fetch('https://www.weersvooruitzicht.nl/api/snow-stations', { signal: AbortSignal.timeout(60000) })).json();
