@@ -110,95 +110,179 @@ function windDirection(degrees) { const points = ['N', 'NE', 'E', 'SE', 'S', 'SW
 function safeNumber(value, fallback = '--') { return Number.isFinite(value) ? Math.round(value) : fallback; }
 
 function renderHourly(data) {
-  hourlyStrip.innerHTML = data.hourly.time.slice(0, 8).map((time, index) => {
+  const start = currentHourIndex(data);
+  hourlyStrip.innerHTML = data.hourly.time.slice(start, start + 8).map((time, offset) => {
+    const index = start + offset;
     const [label, icon] = getWeatherLabel(data.hourly.weather_code[index], data.hourly.is_day[index]);
-    return `<div class="hour ${index === 0 ? 'current' : ''}"><span>${index === 0 ? 'Now' : formatHour(time)}</span><b title="${label}">${icon}</b><strong>${safeNumber(data.hourly.temperature_2m[index])}°</strong></div>`;
+    return `<div class="hour ${offset === 0 ? 'current' : ''}"><span>${offset === 0 ? 'Now' : formatHour(time)}</span><b title="${label}">${icon}</b><strong>${safeNumber(data.hourly.temperature_2m[index])}°</strong></div>`;
   }).join('');
 }
 
+// Rain chart: 3, 8 or 24 hours. 24 hours is hourly, from the same data as the rest of the page.
+// 3 and 8 hours use 15-minute values where a model really provides them: HRRR in the contiguous US and ICON-D2 in
+// central Europe. Elsewhere Open-Meteo only spreads hourly values evenly, so there we offer 8 and 24 hours per hour.
+// Open-Meteo gives precipitation for the hour or quarter before the timestamp, so each slot takes the next value.
+function currentHourIndex(data) {
+  const nowHour = data.current && data.current.time ? data.current.time.slice(0, 13) + ':00' : null;
+  const idx = nowHour ? data.hourly.time.findIndex(t => t >= nowHour) : 0;
+  return idx > 0 ? idx : 0;
+}
+function quarterModel({ latitude: a, longitude: b }) {
+  if (a >= 25 && a <= 49.4 && b >= -124.8 && b <= -67) return ['gfs_hrrr', 'HRRR'];
+  if ((a >= 47 && a <= 55.5 && b >= 2.5 && b <= 15) || (a >= 50.5 && a <= 52.5 && b >= -0.6 && b < 2.5)) return ['icon_d2', 'ICON-D2'];
+  return null;
+}
+let rainRequest = 0;
+const RAIN_LEVELS = [{ upTo: 2, key: 'light', label: 'Light' }, { upTo: 8, key: 'moderate', label: 'Medium' }, { upTo: Infinity, key: 'heavy', label: 'Heavy' }];
+const rainLevel = v => RAIN_LEVELS.findIndex(l => v < l.upTo);
+
 function renderRainChart(data) {
-  const hours = 24;
-  const times = data.hourly.time.slice(0, hours);
-  const values = data.hourly.precipitation.slice(0, hours).map(v => Number.isFinite(v) ? v : 0);
+  if (!rainChart) return;
+  const request = ++rainRequest;
+  const place = selectedPlace;
+  const section = rainChart.closest('.rain-section');
+  const heading = section && section.querySelector('.section-heading-row');
+  const kicker = section && section.querySelector('.section-kicker');
+  const oldSwitch = section && section.querySelector('.rain-range');
+  if (oldSwitch) oldSwitch.remove();
 
-  const isMobile = window.innerWidth <= 530;
-  const width = isMobile ? 340 : 720, height = isMobile ? 220 : 200;
-  const marginLeft = 36, marginRight = 12, marginTop = 16, marginBottom = 24;
-  const plotW = width - marginLeft - marginRight;
-  const plotH = height - marginTop - marginBottom;
-  const baseY = marginTop + plotH;
+  const source = place && quarterModel(place);
+  const hasQuarters = Boolean(source), quarterSource = source && source[1];
+  const start = currentHourIndex(data);
+  const hourly = data.hourly.time.slice(start, start + 24).map((time, i) => {
+    const v = data.hourly.precipitation[start + i + 1];
+    return { time, value: Number.isFinite(v) ? v : 0 };
+  });
+  const snowHours = new Set(data.hourly.time.filter((t, i) => [71, 73, 75, 77, 85, 86].includes(data.hourly.weather_code[i])).map(t => t.slice(0, 13)));
+  const draw = (list, hours, minutes) => {
+    if (kicker) kicker.textContent = `next ${hours} hours`;
+    drawRainChart(list, hours, minutes, snowHours, quarterSource);
+  };
+  draw(hourly, 24, 60);
+  if (!heading || !place) return;
 
-  const bands = [{ mm: 2, label: 'Light' }, { mm: 8, label: 'Med' }, { mm: 20, label: 'Heavy' }];
-  const maxValue = Math.max(...values, 0);
-  const domainMax = Math.max(25, Math.ceil(maxValue * 1.2));
+  const rangeSwitch = document.createElement('div');
+  rangeSwitch.className = 'rain-range';
+  rangeSwitch.setAttribute('role', 'group');
+  rangeSwitch.setAttribute('aria-label', 'Hours shown in the rain chart');
+  rangeSwitch.innerHTML = (hasQuarters ? [3, 8, 24] : [8, 24]).map(h => `<button type="button" data-range="${h}" aria-pressed="${h === 24}">${h} hours</button>`).join('');
+  heading.appendChild(rangeSwitch);
 
-  const xAt = i => marginLeft + (i / (hours - 1)) * plotW;
-  const yAt = v => marginTop + plotH - (Math.min(v, domainMax) / domainMax) * plotH;
+  let quarters = null, chosen = 24;
+  const choose = h => { chosen = h; rangeSwitch.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.range) === h))); };
+  rangeSwitch.addEventListener('click', async event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const hours = Number(button.dataset.range);
+    if (hours === chosen) return;
+    choose(hours);
+    if (hours === 24 || !hasQuarters) { draw(hourly.slice(0, hours), hours, 60); return; }
+    try {
+      // Fetch again after 15 minutes so that "Now" stays correct.
+      if (!quarters || Date.now() - quarters.fetched > 15 * 60000) {
+        const response = await fetch(om(`https://api.open-meteo.com/v1/forecast?latitude=${place.latitude}&longitude=${place.longitude}&minutely_15=precipitation&forecast_minutely_15=33&timezone=auto&models=${source[0]}`));
+        if (!response.ok) throw new Error('No 15-minute values');
+        const { time, precipitation } = (await response.json()).minutely_15;
+        if (time.length < 33 || !precipitation.every(Number.isFinite)) throw new Error('No 15-minute values');
+        quarters = { list: time.slice(0, 32).map((t, i) => ({ time: t, value: precipitation[i + 1] * 4 })), fetched: Date.now() };
+      }
+      if (request === rainRequest && chosen === hours) draw(quarters.list.slice(0, hours * 4), hours, 15);
+    } catch (error) {
+      if (request !== rainRequest) return;
+      choose(24);
+      draw(hourly, 24, 60);
+      const hint = section.querySelector('.rain-hint');
+      if (hint) hint.textContent = 'The 15-minute forecast is not available right now. This is the hourly forecast.';
+    }
+  });
+}
 
-  const points = values.map((v, i) => `${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(' ');
-  const areaPath = `M${xAt(0).toFixed(1)},${baseY.toFixed(1)} L${points.split(' ').join(' L')} L${xAt(hours - 1).toFixed(1)},${baseY.toFixed(1)} Z`;
+// "overnight", "tomorrow afternoon" and so on, seen from the start of the chart.
+function dayPart(iso, nowIso) {
+  const hour = Number(iso.slice(11, 13));
+  const part = hour < 6 ? 0 : hour < 12 ? 1 : hour < 18 ? 2 : 3;
+  if (iso.slice(0, 10) === nowIso.slice(0, 10)) return ['tonight', 'this morning', 'this afternoon', 'this evening'][part];
+  return [Number(nowIso.slice(11, 13)) < 6 ? 'tomorrow night' : 'overnight', 'tomorrow morning', 'tomorrow afternoon', 'tomorrow evening'][part];
+}
 
-  const gridLines = bands.filter(b => b.mm < domainMax).map(b => {
-    const y = yAt(b.mm);
-    return `<line x1="${marginLeft}" y1="${y.toFixed(1)}" x2="${width - marginRight}" y2="${y.toFixed(1)}" stroke="rgba(23,37,34,.1)" stroke-width="1"/><text x="${marginLeft - 6}" y="${(y + 3).toFixed(1)}" text-anchor="end" font-size="9" fill="#687673">${b.label}</text>`;
-  }).join('');
+function rainSummary(list, hours, minutes, snowHours) {
+  // Wet spells with at most an hour between them count as one.
+  const periods = [];
+  list.forEach((p, i) => {
+    if (p.value < 0.1) return;
+    const last = periods[periods.length - 1];
+    if (last && (i - last.end) * minutes <= 60) last.end = i + 1; else periods.push({ start: i, end: i + 1 });
+  });
+  if (!periods.length) return ['Staying dry', `No rain or snow expected in the next ${hours} hours.`];
+  const now = list[0].time;
+  const what = p => {
+    const part = list.slice(p.start, p.end);
+    const kind = ['light', 'moderate', 'heavy'][rainLevel(Math.max(...part.map(x => x.value)))];
+    return `${kind} ${part.some(x => snowHours.has(x.time.slice(0, 13))) ? 'precipitation' : 'rain'}`;
+  };
+  const at = i => formatHour(list[i].time);
+  const [first, next] = periods;
+  const open = first.end >= list.length;
+  let title = what(first);
+  title = title[0].toUpperCase() + title.slice(1);
+  if (first.start === 0) title += open ? ' now and for the next few hours' : ` now, until about ${at(first.end)}`;
+  else title += ` ${dayPart(list[first.start].time, now)}` + (open ? ` from ${at(first.start)}` : `, ${at(first.start)} to ${at(first.end)}`);
+  const total = list.reduce((sum, p) => sum + p.value * minutes / 60, 0);
+  const inches = total / 25.4;
+  const later = next ? `More ${what(next)} ${dayPart(list[next.start].time, now)} from ${at(next.start)}. ` : '';
+  return [title, `${first.start > 0 ? 'Dry until then. ' : ''}${later}About ${total.toFixed(1)} mm (${inches < 0.01 ? 'under 0.01' : inches.toFixed(2)} in) in total over ${hours} hours.`];
+}
 
-  const labelIndexes = [0, 6, 12, 18, hours - 1];
-  const hourLabels = labelIndexes.map(i => {
-    const x = xAt(i);
-    const anchor = i === 0 ? 'start' : i === hours - 1 ? 'end' : 'middle';
-    const label = i === 0 ? 'Now' : new Date(times[i]).toLocaleTimeString('en-GB', { hour: '2-digit' }) + ':00';
-    return `<text x="${x.toFixed(1)}" y="${height - 6}" text-anchor="${anchor}" font-size="9" fill="#687673">${label}</text>`;
-  }).join('');
+function drawRainChart(list, hours, minutes, snowHours, quarterSource) {
+  // The heaviest class present decides how the height is divided, so that a light shower is easy to see too.
+  // Within "light" the height rises faster at first: 0.5 mm/h is already noticeable outside.
+  const peak = Math.max(...list.map(p => p.value));
+  const top = Math.max(30, peak);
+  const share = [[64, 22, 14], [42, 42, 16], [34, 33, 33]][rainLevel(peak)];
+  const heightOf = v => { const i = rainLevel(v); const from = [0, 2, 8][i], to = [2, 8, top][i]; const part = (v - from) / (to - from); return share.slice(0, i).reduce((a, b) => a + b, 0) + share[i] * (i ? part : Math.pow(part, .6)); };
+  const [title, detail] = rainSummary(list, hours, minutes, snowHours);
+  const every = { 3: 4, 8: minutes === 15 ? 8 : 2, 24: 6 }[hours];
+  const ticks = list.map((p, i) => i % every ? '' : `<span style="left:${(i / list.length * 100).toFixed(2)}%">${i ? formatHour(p.time) : 'Now'}</span>`).join('');
+  const bars = list.map(p => `<i><b class="rain-${RAIN_LEVELS[rainLevel(p.value)].key}" style="height:${p.value > 0 ? Math.max(heightOf(p.value), 3).toFixed(1) : 0}%"></b></i>`).join('');
+  rainChart.innerHTML = `<div class="rain-summary"><strong>${title}</strong><span>${detail}</span></div>
+    <div class="rain-plot" tabindex="0" role="img" aria-label="Rainfall per ${minutes === 15 ? '15 minutes' : 'hour'}. ${title}. ${detail}">
+      <div class="rain-levels" style="grid-template-rows:${share.slice().reverse().map(x => `${x}fr`).join(' ')}">${RAIN_LEVELS.slice().reverse().map(l => `<span>${l.label}</span>`).join('')}</div>
+      <div class="rain-bars">${bars}</div>
+      <div class="rain-ticks">${ticks}</div>
+    </div>`;
 
-  const nowX = xAt(0);
+  const hint = rainChart.closest('.rain-section') && rainChart.closest('.rain-section').querySelector('.rain-hint');
+  if (hint) hint.textContent = minutes === 15
+    ? `In 15-minute steps, from the ${quarterSource} weather model. This is not radar: a shower can arrive earlier or later, or just miss you.`
+    : 'Hourly forecast. Tap a bar to see the amount.';
 
-  rainChart.innerHTML = `<svg id="rainChartSvg" viewBox="0 0 ${width} ${height}" preserveAspectRatio="none" role="img" aria-label="Rain intensity per hour for the next 24 hours, current value ${values[0].toFixed(1)} millimetres per hour">
-    ${gridLines}
-    <line x1="${nowX.toFixed(1)}" y1="${marginTop}" x2="${nowX.toFixed(1)}" y2="${baseY.toFixed(1)}" stroke="#e77b5e" stroke-width="1.5" stroke-dasharray="3,3"/>
-    <path d="${areaPath}" fill="rgba(23,109,103,.14)"/>
-    <polyline points="${points}" fill="none" stroke="#0d54c9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-    ${hourLabels}
-    <line id="rainHoverLine" x1="${nowX.toFixed(1)}" y1="${marginTop}" x2="${nowX.toFixed(1)}" y2="${baseY.toFixed(1)}" stroke="#172522" stroke-width="1" opacity="0" />
-    <circle id="rainHoverDot" cx="${nowX.toFixed(1)}" cy="${yAt(values[0]).toFixed(1)}" r="4" fill="#0d54c9" stroke="#fbfaf6" stroke-width="2" opacity="0"/>
-    <rect id="rainHoverArea" x="${marginLeft}" y="${marginTop}" width="${plotW}" height="${plotH}" fill="transparent"/>
-  </svg>`;
-
-  const svg = rainChart.querySelector('#rainChartSvg');
-  const hoverArea = rainChart.querySelector('#rainHoverArea');
-  const hoverDot = rainChart.querySelector('#rainHoverDot');
-  const hoverLine = rainChart.querySelector('#rainHoverLine');
-
-  function showAt(clientX) {
-    const rect = svg.getBoundingClientRect();
-    const svgX = (clientX - rect.left) * (width / rect.width);
-    let index = Math.round(((svgX - marginLeft) / plotW) * (hours - 1));
-    index = Math.max(0, Math.min(hours - 1, index));
-    const x = xAt(index);
-    const y = yAt(values[index]);
-    hoverDot.setAttribute('cx', x.toFixed(1));
-    hoverDot.setAttribute('cy', y.toFixed(1));
-    hoverDot.setAttribute('opacity', '1');
-    hoverLine.setAttribute('x1', x.toFixed(1));
-    hoverLine.setAttribute('x2', x.toFixed(1));
-    hoverLine.setAttribute('opacity', '.25');
-    const time = index === 0 ? 'Now' : formatHour(times[index]);
-    const value = values[index];
-    rainTooltip.innerHTML = `<strong>${time}</strong><span>${value > 0 ? `${value.toFixed(1)} mm/h` : 'Dry'}</span>`;
+  const plot = rainChart.querySelector('.rain-plot');
+  const barBox = rainChart.querySelector('.rain-bars');
+  let active = -1;
+  const hide = () => { if (active >= 0) barBox.children[active].classList.remove('active'); active = -1; rainTooltip.hidden = true; };
+  const show = index => {
+    hide();
+    active = Math.max(0, Math.min(list.length - 1, index));
+    const bar = barBox.children[active];
+    bar.classList.add('active');
+    const { time, value } = list[active];
+    const end = new Date(new Date(time).getTime() + minutes * 60000);
+    rainTooltip.innerHTML = `<strong>${formatHour(time)} – ${formatHour(end)}</strong><span>${value > 0 ? `${value.toFixed(1)} mm/h` : 'Dry'}</span>`;
     rainTooltip.hidden = false;
-    const wrapRect = rainChart.getBoundingClientRect();
-    const px = (x / width) * wrapRect.width;
-    const py = (y / height) * wrapRect.height;
-    rainTooltip.style.left = `${Math.min(Math.max(px, 34), wrapRect.width - 34)}px`;
-    rainTooltip.style.top = `${Math.max(py - 10, 4)}px`;
-  }
-
-  hoverArea.addEventListener('pointermove', event => showAt(event.clientX));
-  hoverArea.addEventListener('pointerdown', event => showAt(event.clientX));
-  hoverArea.addEventListener('pointerleave', () => {
-    hoverDot.setAttribute('opacity', '0');
-    hoverLine.setAttribute('opacity', '0');
-    rainTooltip.hidden = true;
+    const wrap = rainTooltip.offsetParent.getBoundingClientRect(), box = bar.getBoundingClientRect(), fill = bar.firstElementChild.getBoundingClientRect();
+    rainTooltip.style.left = `${Math.min(Math.max(box.left + box.width / 2 - wrap.left, 58), wrap.width - 58)}px`;
+    rainTooltip.style.top = `${fill.top - wrap.top - 8}px`;
+  };
+  const fromPointer = event => { const r = barBox.getBoundingClientRect(); show(Math.floor((event.clientX - r.left) / r.width * list.length)); };
+  rainTooltip.hidden = true;
+  barBox.addEventListener('pointermove', fromPointer);
+  barBox.addEventListener('pointerdown', fromPointer);
+  barBox.addEventListener('pointerleave', event => { if (event.pointerType === 'mouse') hide(); });
+  plot.addEventListener('blur', hide);
+  plot.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    show(active + (event.key === 'ArrowRight' ? 1 : -1));
   });
 }
 
