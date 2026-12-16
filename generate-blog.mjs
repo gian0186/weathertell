@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { alpen } from './alpen.mjs';
+import { maan } from './maan.mjs';
 import path from 'node:path';
 
 const root = process.cwd();
@@ -1498,6 +1499,77 @@ const posts = [
     related: [['../white-christmas-2026-odds/', 'White Christmas 2026 odds'], ['../polar-vortex-explained-winter-2026-27/', 'Polar vortex split 2026'], ['../where-is-it-warm-in-december/', 'Where is it warm in December?']]
   },
   {
+    slug: 'christmas-eve-supermoon-2026',
+    featuredCitySlug: 'new-york',
+    featuredCityName: 'New York',
+    category: 'Outdoors',
+    time: '4 min read',
+    datePublished: '2026-12-16',
+    photoCredit: 'Photo: a supermoon over the Finnish coast in 2014, Jukka, <a href="https://commons.wikimedia.org/wiki/File:Supermoon_(14854335426).jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY 2.0)',
+    title: 'Christmas Eve Supermoon 2026: Time and Cloud Forecast',
+    description: 'The closest full moon since 2018 rises over Christmas 2026. Moonrise times for US and UK cities, and a cloud forecast that is refreshed every night.',
+    keyFacts: [
+      '<strong>Full moon in the US:</strong> Wednesday, December 23, 2026, at 8:28pm Eastern, 7:28pm Central, 6:28pm Mountain and 5:28pm Pacific.',
+      '<strong>Full moon in the UK:</strong> Thursday, December 24, at 1:28am.',
+      '<strong>When to look:</strong> around moonrise on December 23 or on Christmas Eve. The Moon looks full on both evenings.',
+      '<strong>Why it is special:</strong> the closest full moon since January 2018. None will be closer until February 2028.',
+      '<strong>Clouds:</strong> [[live:maan-kort]]'
+    ],
+    lead: 'The last full moon of 2026 arrives just in time for Christmas, and it is the closest one in almost nine years. Here is when it rises where you live, whether the sky looks clear, and what makes this supermoon different.',
+    sections: [
+      ['when', 'What time is the Christmas Eve supermoon?', 'The Moon is exactly full at 01:28 UTC on December 24. In the US that is still the evening of Wednesday, December 23: 8:28pm in New York, 7:28pm in Chicago, 6:28pm in Denver and 5:28pm in Los Angeles. It reaches its closest point to Earth about seven hours later.</p><p>You cannot see the difference between the Moon on December 23 and on December 24, so you have two evenings to try. On the 23rd it comes up shortly before sunset in the US. On Christmas Eve it rises about 40 to 55 minutes after sunset, in a darkening sky.</p><div class="sun-table-wrap"><table class="sun-table"><thead><tr><th>City</th><th>Moonrise Dec 23</th><th>Sunset Dec 23</th><th>Moonrise Dec 24</th></tr></thead><tbody><tr><td>New York</td><td>3:58pm</td><td>4:32pm</td><td>5:14pm</td></tr><tr><td>Boston</td><td>3:38pm</td><td>4:15pm</td><td>4:56pm</td></tr><tr><td>Washington</td><td>4:18pm</td><td>4:50pm</td><td>5:34pm</td></tr><tr><td>Atlanta</td><td>5:07pm</td><td>5:34pm</td><td>6:22pm</td></tr><tr><td>Miami</td><td>5:14pm</td><td>5:35pm</td><td>6:26pm</td></tr><tr><td>Chicago</td><td>3:50pm</td><td>4:23pm</td><td>5:07pm</td></tr><tr><td>Minneapolis</td><td>3:59pm</td><td>4:35pm</td><td>5:18pm</td></tr><tr><td>Dallas</td><td>5:03pm</td><td>5:26pm</td><td>6:17pm</td></tr><tr><td>Denver</td><td>4:12pm</td><td>4:39pm</td><td>5:29pm</td></tr><tr><td>Phoenix</td><td>5:05pm</td><td>5:25pm</td><td>6:19pm</td></tr><tr><td>Los Angeles</td><td>4:29pm</td><td>4:48pm</td><td>5:44pm</td></tr><tr><td>Seattle</td><td>3:47pm</td><td>4:21pm</td><td>5:09pm</td></tr><tr><td>London</td><td>2:48pm</td><td>3:54pm</td><td>4:07pm</td></tr><tr><td>Edinburgh</td><td>2:21pm</td><td>3:40pm</td><td>3:45pm</td></tr></tbody></table></div><p class="rain-hint" style="margin-top:10px">Our own calculation, in local time, for a flat horizon. Hills and buildings make the Moon appear later.'],
+      ['clouds', 'Will the sky be clear?', '[[live:maan-kort]]</p>[[live:maan-tabel]]<p>A full moon is bright enough to shine through thin cloud. You may even see a halo, a pale ring around the Moon made by ice crystals in high clouds. Check your own city in the <a href="../../14-day-forecast/">14-day forecast</a>, or see your odds of snow in our guide to a <a href="../white-christmas-2026-odds/">white Christmas in 2026</a>.'],
+      ['special', 'Why is this supermoon special?', 'The Moon travels around the Earth in an ellipse, not a circle, so its distance changes all the time. When a full moon falls close to the nearest point, we call it a supermoon. This time the two are only about seven hours apart.</p><p>At the moment it is full, the Moon is about 356,700 km (221,700 miles) away. <a href="https://earthsky.org/tonight/december-full-moon-mimics-the-june-sun/" target="_blank" rel="noopener">EarthSky</a> calls it the nearest full moon since January 2018, with none closer until February 2028, and our own calculation agrees. The date is unusual too. The last full moon on Christmas Day was in 2015, and the next one is on December 25, 2034. December\'s full moon is also known as the Cold Moon.'],
+      ['size', 'How much bigger and brighter will it look?', 'It looks 14% wider and about 30% brighter than the smallest full moon of 2026, the one on May 31. Against an average full moon the gain is small: about 7% wider and 14% brighter. Without a second Moon to compare it with, that is hard to notice.</p><p>Near the horizon it can still look huge. That is an illusion: next to trees and buildings, your brain judges it to be larger. The orange color is real. Low moonlight takes a longer path through the air, which scatters more of the blue light out of the way than the red.'],
+      ['high', 'Why the December full moon climbs so high', 'A full moon sits roughly opposite the Sun. In December the Sun is low in the northern sky, so the full moon rides high and follows much the same path as the Sun does in June. Around midnight it stands about 76 degrees above the horizon in New York, 83 degrees in Los Angeles and 65 degrees in London. The two bright stars near it are Castor and Pollux, in Gemini.'],
+      ['tips', 'Tips for seeing and photographing it', 'Pick a spot with a clear view to the northeast, such as a beach, a hill or an open field, and be there around the moonrise time in the table. Binoculars already show the dark plains and some craters. With a phone, zoom in, tap on the Moon and turn the exposure down, otherwise it becomes a white blob. A tree or a steeple in the frame helps to show its size. Clouded out? The next full moon, on January 22, 2027, is a supermoon as well.']
+    ],
+    summary: 'The Moon is full at 8:28pm Eastern on December 23, 2026, which is 1:28am on Christmas Eve in the UK. It is the closest full moon since January 2018. [[live:maan-kort]]',
+    faq: [
+      ['What time is the supermoon on December 23 and 24, 2026?', 'It is exactly full at 8:28pm Eastern, 7:28pm Central, 6:28pm Mountain and 5:28pm Pacific on December 23, and at 1:28am on December 24 in the UK.'],
+      ['Where will the sky be clear for the supermoon?', '[[live:maan-kort]]'],
+      ['Is there a full moon on Christmas 2026?', 'Almost. The Moon is full on the night of December 23 to 24 and still looks full on Christmas Eve. The last full moon on Christmas Day was in 2015; the next is in 2034.'],
+      ['How much bigger is a supermoon?', 'This one looks 14% wider than the smallest full moon of 2026, and about 7% wider than an average full moon.'],
+      ['When is the next supermoon?', 'On January 22, 2027. At about 357,600 km (222,200 miles) it is almost as close.']
+    ],
+    related: [['../white-christmas-2026-odds/', 'White Christmas 2026 odds'], ['../winter-solstice-2026/', 'Winter solstice 2026'], ['../../sunrise-sunset/', 'Sunrise and sunset times']]
+  },
+  {
+    slug: 'why-is-it-so-warm-in-december',
+    featuredCitySlug: 'new-york',
+    featuredCityName: 'New York',
+    category: 'Temperature',
+    time: '5 min read',
+    datePublished: '2026-12-17',
+    photoCredit: 'Photo: Brooklyn Bridge at sunset in the very warm December of 2015, Asimpatel, <a href="https://commons.wikimedia.org/wiki/File:SunsetFromBrooklynBridge.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY-SA 4.0)',
+    title: 'Why Is It So Warm in December 2026?',
+    description: 'December 2026 started 5 to 13°F warmer than normal in most big US cities. What El Niño and the jet stream have to do with it, and how long it will last.',
+    keyFacts: [
+      '<strong>How warm?</strong> From December 1 to 14, ten of the eleven US cities we checked were 5 to 13°F above normal. Los Angeles was close to normal.',
+      '<strong>Main cause:</strong> a very strong El Niño, which tends to keep the northern US mild.',
+      '<strong>Underneath it:</strong> winters have warmed over the decades, so a mild pattern starts from a higher base.',
+      '<strong>Next:</strong> cooler for now in the East, then around 60°F again in New York, Boston and Washington around December 24.',
+      '<strong>After that:</strong> the December 16 forecast turns much colder from Christmas Day into December 26.'
+    ],
+    lead: 'It reached 67°F in New York, and Burlington, Vermont, had no snow yet. The first half of December 2026 felt more like November in much of the US. We compared eleven cities with their normal temperatures and looked at what is behind it.',
+    sections: [
+      ['how-warm', 'How warm has December 2026 been?', 'We compared the average temperature of December 1 to 14 with the normal for the same days in 1991 to 2020. Minneapolis stands out: more than 13°F above normal. Atlanta reached 76°F and Dallas 79°F.</p><div class="sun-table-wrap"><table class="sun-table"><thead><tr><th>City</th><th>Dec 1-14, 2026</th><th>Normal</th><th>Difference</th><th>Warmest day</th></tr></thead><tbody><tr><td><a href="../../weather/minneapolis/">Minneapolis</a></td><td>36.1°F</td><td>22.8°F</td><td>+13.4°F</td><td>55°F</td></tr><tr><td><a href="../../weather/chicago/">Chicago</a></td><td>40.9°F</td><td>32.2°F</td><td>+8.7°F</td><td>56°F</td></tr><tr><td><a href="../../weather/new-york/">New York</a></td><td>45.9°F</td><td>38.0°F</td><td>+7.9°F</td><td>67°F</td></tr><tr><td><a href="../../weather/atlanta/">Atlanta</a></td><td>53.2°F</td><td>46.2°F</td><td>+7.0°F</td><td>76°F</td></tr><tr><td><a href="../../weather/washington-dc/">Washington</a></td><td>46.7°F</td><td>40.0°F</td><td>+6.7°F</td><td>69°F</td></tr><tr><td><a href="../../weather/boston/">Boston</a></td><td>41.7°F</td><td>35.3°F</td><td>+6.4°F</td><td>67°F</td></tr><tr><td><a href="../../weather/seattle/">Seattle</a></td><td>45.9°F</td><td>39.5°F</td><td>+6.4°F</td><td>55°F</td></tr><tr><td><a href="../../weather/denver/">Denver</a></td><td>33.6°F</td><td>27.4°F</td><td>+6.2°F</td><td>57°F</td></tr><tr><td><a href="../../weather/dallas/">Dallas</a></td><td>56.3°F</td><td>50.3°F</td><td>+6.1°F</td><td>79°F</td></tr><tr><td><a href="../../weather/miami/">Miami</a></td><td>77.6°F</td><td>72.1°F</td><td>+5.5°F</td><td>84°F</td></tr><tr><td><a href="../../weather/los-angeles/">Los Angeles</a></td><td>55.4°F</td><td>54.6°F</td><td>+0.8°F</td><td>72°F</td></tr></tbody></table></div><p class="rain-hint" style="margin-top:10px">Our calculation from reanalysis data via Open-Meteo, day and night combined. These are model-based values for an area around the city, so an official station can differ by a few degrees. Differences were calculated before rounding.</p><p>Vermont stood out as well. <a href="https://vermontpublic.org/local-news/2026-12-15/super-el-nino-brings-record-warm-temperatures-vermont" target="_blank" rel="noopener">Vermont Public</a> reported that Burlington had its hottest November on record and no snow at all so far. For December 15, 64°F was forecast there, which would be the warmest for that date since records began in 1901.'],
+      ['el-nino', 'El Niño: the main reason', 'The Pacific Ocean near the equator is unusually warm this winter. From September to November it was 2.2°C (4°F) above average in the key region, according to <a href="https://actionnews5.com/2026/12/15/breakdown-december-2026-el-nio-update" target="_blank" rel="noopener">Action News 5</a>, citing NOAA data. That ties 1997 for the strongest on record for those months and falls in the highest category: a very strong El Niño.</p><p>In an <a href="../../glossary/el-nino-la-nina/">El Niño</a> winter the Pacific <a href="../../glossary/jet-stream/">jet stream</a> usually shifts south. Storms and rain then favor California and the southern states, while cold air from Canada reaches the northern states less often. That is why the Upper Midwest and the Northeast tend to be mild. What it means for the rest of the season is in our <a href="../winter-2026-27-forecast-el-nino/">winter 2026-27 forecast</a>.'],
+      ['2015', 'It happened before: December 2015', 'During the very strong El Niño of 2015-16 the same thing happened. In the data we used, December 2015 was the warmest December of the years 1991 to 2020 in New York, Boston, Washington and Atlanta. New York averaged 47.4°F that month, against 41.7°F in the runner-up, 2001. The first half of December 2026 is not far off in New York, at 45.9°F, but the second half still has to be counted, and it normally gets colder toward the end of the month.'],
+      ['climate', 'Is climate change part of it?', 'El Niño is a natural cycle that existed long before humans warmed the climate. But it now comes on top of a warmer world. Dartmouth climate scientist Justin Mankin told Vermont Public that this winter is "an already supersized normal climate phenomenon layered on top of rapidly accelerated warming." Whether climate change also makes El Niño itself stronger is not settled; Mankin speaks of "some suggestive evidence." One warm month proves nothing by itself.'],
+      ['how-long', 'How long will the warm weather last?', 'This is the forecast as of December 16: the middle of the 51 runs of the European ECMWF model.</p><ul><li><strong>Until December 21:</strong> the East is cooler, with highs around 40°F in New York and Boston and around 50°F in Atlanta.</li><li><strong>December 23 to 25:</strong> a new burst of warmth in the East. New York, Boston and Washington reach about 60°F.</li><li><strong>From Christmas Day:</strong> colder air moves in from the west. Highs drop to about 14°F in Minneapolis and 23°F in Chicago on December 25, and to the upper 30s in New York and Boston on December 26.</li></ul><p>More than a week ahead, the timing can still shift by a day or more. In an outlook issued on December 4, NOAA favored above-normal temperatures for much of the northern US from December 19 to January 1, <a href="https://snowbrains.com/noaa-christmas-weather-forecast-2026-el-nino-polar-vortex/" target="_blank" rel="noopener">SnowBrains</a> reports. A mild winter overall and a few sharp cold snaps can go together. A disturbed <a href="../polar-vortex-explained-winter-2026-27/">polar vortex</a> is one way that can happen. For your own city, see the <a href="../../14-day-forecast/">14-day forecast</a>, and for snow our <a href="../white-christmas-2026-odds/">white Christmas odds</a>.'],
+      ['uk', 'And in the UK?', 'London was mild too: 48.1°F (8.9°C) on average from December 1 to 14, about 6°F (3.4°C) above normal. The link with El Niño is much weaker there. Mild spells in a British winter usually come with westerly and southwesterly winds that carry air from the Atlantic. In the same forecast, highs in London come down to about 45°F (7°C) in the days before Christmas.']
+    ],
+    summary: 'The first half of December 2026 was 5 to 13°F warmer than normal in ten of eleven big US cities, mainly because of a very strong El Niño on top of a warmer climate. In the December 16 forecast the East gets another burst of about 60°F around Christmas Eve, followed by much colder air.',
+    faq: [
+      ['Why is it so warm in December 2026?', 'Mainly because of a very strong El Niño. It shifts the Pacific jet stream south, so cold Canadian air reaches the northern US less often. Long-term warming adds to it.'],
+      ['Will it be warm on Christmas 2026?', 'In the December 16 forecast, New York, Boston and Washington reach about 60°F on Christmas Eve and stay mild for part of Christmas Day, with much colder air by December 26. The Midwest is already cold by then.'],
+      ['Does El Niño always mean a warm winter?', 'No. It raises the odds of a mild winter in the northern US, but cold snaps and snowstorms still happen. The southern states are often wetter and somewhat cooler.'],
+      ['What was the warmest December?', 'Of the years 1991 to 2020, December 2015 was the warmest in New York, Boston, Washington and Atlanta, also during a very strong El Niño.']
+    ],
+    related: [['../winter-2026-27-forecast-el-nino/', 'Winter 2026-27 forecast'], ['../december-2026-weather-forecast/', 'December 2026 weather forecast'], ['../white-christmas-2026-odds/', 'White Christmas 2026 odds'], ['../where-is-it-warm-in-december/', 'Where is it warm in December?']]
+  },
+  {
     slug: 'geminid-meteor-shower-2026',
     featuredCitySlug: 'los-angeles',
     featuredCityName: 'Los Angeles',
@@ -1571,8 +1643,8 @@ const posts = [
 
 // Posts with a future datePublished are scheduled: they stay out of every page, listing and
 // the sitemap until that date (a daily cron redeploys the site), and links to them are hidden.
-// Fill the [[live:alpen-...]] tokens (snow figures, refreshed by the nightly build).
-const alp = alpen('en'), live = { 'alpen-kort': alp.kort, 'alpen-gemeten': alp.gemeten, 'alpen-verwachting': alp.verwachting };
+// Fill the [[live:...]] tokens (Alps snow and supermoon clouds, refreshed by the nightly build).
+const alp = alpen('en'), mn = maan('en'), live = { 'maan-kort': mn.kort, 'maan-tabel': mn.tabel, 'alpen-kort': alp.kort, 'alpen-gemeten': alp.gemeten, 'alpen-verwachting': alp.verwachting };
 const vulLive = v => typeof v === 'string' ? v.replace(/\[\[live:([a-z-]+)\]\]/g, (m, k) => { if (!(k in live)) throw new Error(`unknown ${m}`); return live[k]; }) : Array.isArray(v) ? v.map(vulLive) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, w]) => [k, vulLive(w)])) : v;
 posts.splice(0, posts.length, ...vulLive(posts));
 
