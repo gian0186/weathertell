@@ -71,9 +71,13 @@ async function reverseGeocode(latitude, longitude) {
 
 function applyResolvedName(place, latitude, longitude) {
   if (!place || selectedPlace.latitude !== latitude || selectedPlace.longitude !== longitude) return;
+  const index = savedIndex(selectedPlace);
   selectedPlace.name = place.name;
   selectedPlace.admin1 = place.admin1;
+  // Saved before the name was known: store the real name there too.
+  if (index >= 0 && savedPlaces[index].name === 'My location') storePlaces(savedPlaces.map((p, i) => i === index ? { ...p, name: place.name, admin1: place.admin1 } : p));
   locationName.textContent = `${place.name}${place.admin1 ? `, ${place.admin1}` : ''}`;
+  renderPlaces();
 }
 
 const sharedLocationParams = new URLSearchParams(window.location.search);
@@ -465,15 +469,21 @@ function renderWeather(data) {
 }
 
 async function loadWeather(place) {
+  if (place !== selectedPlace) placeNote.textContent = '';
   selectedPlace = place;
+  renderPlaces();
   locationName.textContent = `${place.name}${place.admin1 ? `, ${place.admin1}` : ''}`;
   updatedText.textContent = 'Loading forecast...';
   try {
     const params = new URLSearchParams({ latitude: place.latitude, longitude: place.longitude, timezone: 'auto', forecast_days: FORECAST_DAYS, current: 'temperature_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,is_day,relative_humidity_2m', hourly: 'temperature_2m,weather_code,precipitation,is_day', daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,precipitation_sum,sunshine_duration,sunrise,sunset' });
     const response = await fetch(om(`https://api.open-meteo.com/v1/forecast?${params}`));
     if (!response.ok) throw new Error('Weather data unavailable');
-    renderWeather(await response.json());
+    const data = await response.json();
+    // Another place was chosen in the meantime: drop this answer.
+    if (selectedPlace !== place) return;
+    renderWeather(data);
   } catch (error) {
+    if (selectedPlace !== place) return;
     updatedText.textContent = 'Could not load the forecast';
     console.error(error);
   }
@@ -520,4 +530,122 @@ document.querySelector('#locationButton').addEventListener('click', () => {
     applyResolvedName(await reverseGeocode(latitude, longitude), latitude, longitude);
   }, () => { updatedText.textContent = 'Could not determine your location'; });
 });
+// Saved places live only in localStorage on the visitor's own device.
+// The first place in the list is the one the homepage opens with.
+const PLACES_KEY = 'wt-places';
+const MAX_PLACES = 8;
+const isHomePage = window.location.pathname === '/' || window.location.pathname === '/index.html';
+const placeTemps = new Map();
+
+function readPlaces() {
+  try {
+    const list = JSON.parse(localStorage.getItem(PLACES_KEY));
+    return Array.isArray(list) ? list.filter(p => p && typeof p.name === 'string' && Number.isFinite(p.latitude) && Number.isFinite(p.longitude)).slice(0, MAX_PLACES) : [];
+  } catch (error) { return []; }
+}
+let savedPlaces = readPlaces();
+
+function storePlaces(list) {
+  try { localStorage.setItem(PLACES_KEY, JSON.stringify(list)); } catch (error) { return false; }
+  savedPlaces = list;
+  return true;
+}
+
+// Search can return slightly different coordinates than the location page for the same place.
+function samePlace(a, b) {
+  const dLat = Math.abs(a.latitude - b.latitude), dLon = Math.abs(a.longitude - b.longitude);
+  return (dLat < 0.005 && dLon < 0.005) || (a.name === b.name && dLat < 0.1 && dLon < 0.15);
+}
+const savedIndex = place => savedPlaces.findIndex(p => samePlace(p, place));
+const placeKey = place => `${place.latitude},${place.longitude}`;
+
+const savedRow = document.createElement('div');
+savedRow.className = 'saved-places';
+savedRow.setAttribute('role', 'group');
+savedRow.setAttribute('aria-label', 'My places');
+searchForm.after(savedRow);
+const placeActions = document.createElement('div');
+placeActions.className = 'place-actions';
+placeActions.innerHTML = '<button type="button" class="place-save"></button><button type="button" class="place-first" hidden>Open the site with this</button><span class="place-note" role="status"></span>';
+locationName.after(placeActions);
+const saveButton = placeActions.querySelector('.place-save');
+const firstButton = placeActions.querySelector('.place-first');
+const placeNote = placeActions.querySelector('.place-note');
+
+function renderPlaces() {
+  const index = savedIndex(selectedPlace);
+  saveButton.innerHTML = `<span aria-hidden="true">${index >= 0 ? '★' : '☆'}</span> ${index >= 0 ? 'Saved' : 'Save place'}`;
+  saveButton.setAttribute('aria-pressed', String(index >= 0));
+  firstButton.hidden = index < 1;
+  document.body.classList.toggle('has-places', savedPlaces.length > 0);
+  savedRow.hidden = savedPlaces.length === 0;
+  savedRow.replaceChildren(...savedPlaces.map((place, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-pressed', String(i === index));
+    const name = document.createElement('span');
+    name.textContent = place.name;
+    button.append(name);
+    if (placeTemps.has(placeKey(place))) {
+      const temp = document.createElement('strong');
+      temp.textContent = `${placeTemps.get(placeKey(place))}°`;
+      button.append(temp);
+    }
+    button.addEventListener('click', () => {
+      searchInput.value = place.name;
+      suggestions.hidden = true;
+      loadWeather({ ...place });
+      savedRow.children[i].focus({ preventScroll: true });
+    });
+    return button;
+  }));
+}
+
+// Current temperature on the buttons.
+async function loadPlaceTemps() {
+  const todo = savedPlaces.filter(p => !placeTemps.has(placeKey(p)));
+  if (!todo.length) return;
+  try {
+    const params = new URLSearchParams({ latitude: todo.map(p => p.latitude).join(','), longitude: todo.map(p => p.longitude).join(','), current: 'temperature_2m' });
+    const response = await fetch(om(`https://api.open-meteo.com/v1/forecast?${params}`));
+    if (!response.ok) return;
+    [].concat(await response.json()).forEach((item, i) => {
+      if (item.current && Number.isFinite(item.current.temperature_2m)) placeTemps.set(placeKey(todo[i]), safeNumber(item.current.temperature_2m));
+    });
+    renderPlaces();
+  } catch (error) { /* the buttons also work without a temperature */ }
+}
+
+saveButton.addEventListener('click', () => {
+  const index = savedIndex(selectedPlace);
+  if (index >= 0) {
+    if (storePlaces(savedPlaces.filter((p, i) => i !== index))) placeNote.textContent = 'Place removed.';
+  } else if (savedPlaces.length >= MAX_PLACES) {
+    placeNote.textContent = `You can save ${MAX_PLACES} places. Remove one first.`;
+  } else {
+    const { name, admin1, country } = selectedPlace;
+    const place = { name, admin1: admin1 || '', country: country || '', latitude: Number(selectedPlace.latitude.toFixed(4)), longitude: Number(selectedPlace.longitude.toFixed(4)) };
+    if (!storePlaces([...savedPlaces, place])) placeNote.textContent = 'Saving does not work in this browser.';
+    else placeNote.textContent = savedPlaces.length === 1 ? `The homepage now opens with ${name}.` : '';
+    loadPlaceTemps();
+  }
+  renderPlaces();
+});
+firstButton.addEventListener('click', () => {
+  const index = savedIndex(selectedPlace);
+  if (index < 1) return;
+  const place = savedPlaces[index];
+  if (storePlaces([place, ...savedPlaces.filter((p, i) => i !== index)])) placeNote.textContent = `The homepage now opens with ${place.name}.`;
+  renderPlaces();
+  saveButton.focus({ preventScroll: true });
+});
+
+if (isHomePage && savedPlaces.length && !handledByQuery && selectedPlace.name !== 'My location') {
+  selectedPlace = { ...savedPlaces[0] };
+  searchInput.value = selectedPlace.name;
+  // The text in the HTML is about London, so do not leave it under another name.
+  currentSummary.textContent = '';
+  [windSpeed, rainChance, document.querySelector('#daylightText')].forEach(el => { if (el) el.textContent = '--'; });
+}
+loadPlaceTemps();
 if (!handledByQuery) loadWeather(selectedPlace);
