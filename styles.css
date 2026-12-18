@@ -93,6 +93,9 @@ h1 em { color: #7dd3fc; }
 .sun-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; padding: 20px 0 4px; }
 .sun-table-wrap { overflow-x: auto; margin-top: 20px; border: 1px solid rgba(23,37,34,.12); border-radius: 8px; background: var(--white); }
 .sun-table { width: 100%; border-collapse: collapse; min-width: 480px; }
+/* Tables with at most three columns fit on a phone: no minimum width, and cells may wrap. */
+.sun-table:not(:has(tr > :nth-child(4))) { min-width: 0; }
+.sun-table:not(:has(tr > :nth-child(4))) :is(th, td) { white-space: normal; }
 .sun-table th { padding: 13px 16px; text-align: left; color: var(--teal); text-transform: uppercase; letter-spacing: 1px; font-size: 9px; font-weight: 700; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .sun-table td { padding: 13px 16px; border-bottom: 1px solid var(--line); font-size: 13px; color: var(--ink); white-space: nowrap; }
 .sun-table tbody tr:last-child td { border-bottom: 0; }
